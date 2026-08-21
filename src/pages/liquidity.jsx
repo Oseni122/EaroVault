@@ -17,7 +17,7 @@ import {
 import {
   EARO_ADDRESS,
   USDT_ADDRESS,
-} from "../Contracts/Contract";
+} from "../Contracts/contract";
 
 
 function Liquidity() {

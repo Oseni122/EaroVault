@@ -10,7 +10,7 @@ import {
   EAROVAULT__ADDRESS,
 
   USDT_ADDRESS,
-} from "../Contracts/Contract";
+} from "../Contracts/contract";
 
 
 // ============================================================
