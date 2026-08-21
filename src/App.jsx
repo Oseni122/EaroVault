@@ -1,12 +1,10 @@
 import { BrowserRouter, Routes, Route } from "react-router-dom";
 
-import "./app.css";
-
+import "./App.css";
 import Navbar from "./Components/Navbar";
-
 import Dashboard from "./pages/Dashboard";
 import MiniSwap from "./pages/Miniswap";
-import Liquidity from "./pages/Liquidity";
+import Liquidity from "./pages/liquidity";
 import Vault from "./pages/Vault";
 import History from "./pages/History";
 
