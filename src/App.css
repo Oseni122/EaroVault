@@ -1,0 +1,4982 @@
+/* =========================================================
+   EAROVAULT APP
+   GLOBAL APPLICATION LAYOUT
+   ========================================================= */
+
+
+/* =========================================================
+   APPLICATION
+   ========================================================= */
+
+.ev-app {
+
+  width: 100%;
+
+  min-height: 100vh;
+
+  background:
+    radial-gradient(
+      circle at 50% -20%,
+      rgba(217, 181, 109, 0.055),
+      transparent 35%
+    ),
+
+    #07090b;
+
+  color: #f4f3ef;
+
+  overflow-x: hidden;
+
+}
+
+
+/* =========================================================
+   NAVBAR
+   ========================================================= */
+
+.ev-navbar {
+
+  width: 100%;
+
+  height: 76px;
+
+  padding:
+    0 32px;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: space-between;
+
+  gap: 30px;
+
+  border-bottom:
+    1px solid rgba(255, 255, 255, 0.065);
+
+  background:
+    rgba(7, 9, 11, 0.82);
+
+  backdrop-filter:
+    blur(20px);
+
+  -webkit-backdrop-filter:
+    blur(20px);
+
+  position: sticky;
+
+  top: 0;
+
+  z-index: 100;
+
+}
+
+
+/* =========================================================
+   BRAND
+   ========================================================= */
+
+.ev-navbar-brand {
+
+  display: flex;
+
+  align-items: center;
+
+  gap: 11px;
+
+  flex-shrink: 0;
+
+  color: #ffffff;
+
+}
+
+
+.ev-brand-mark {
+
+  width: 38px;
+
+  height: 38px;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  border-radius: 11px;
+
+  background:
+    linear-gradient(
+      145deg,
+      #f1d99b,
+      #b8904c
+    );
+
+  color: #08090a;
+
+  font-family:
+    "Manrope",
+    sans-serif;
+
+  font-size: 19px;
+
+  font-weight: 800;
+
+  box-shadow:
+    0 8px 25px
+    rgba(217, 181, 109, 0.18);
+
+}
+
+
+.ev-brand-text {
+
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 1px;
+
+}
+
+
+.ev-brand-name {
+
+  color: #ffffff;
+
+  font-family:
+    "Manrope",
+    sans-serif;
+
+  font-size: 15px;
+
+  font-weight: 800;
+
+  letter-spacing:
+    -0.03em;
+
+}
+
+
+.ev-brand-tagline {
+
+  color: #666d75;
+
+  font-family:
+    "DM Mono",
+    monospace;
+
+  font-size: 7px;
+
+  letter-spacing:
+    0.08em;
+
+  text-transform:
+    uppercase;
+
+}
+
+
+/* =========================================================
+   NAVIGATION LINKS
+   ========================================================= */
+
+.ev-nav-links {
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  gap: 4px;
+
+  flex: 1;
+
+}
+
+
+.ev-nav-link {
+
+  position: relative;
+
+  padding:
+    9px 13px;
+
+  border-radius: 9px;
+
+  color: #858b93;
+
+  font-size: 11px;
+
+  font-weight: 600;
+
+  white-space: nowrap;
+
+  transition:
+    color 180ms ease,
+    background 180ms ease;
+
+}
+
+
+.ev-nav-link:hover {
+
+  color: #f1d99b;
+
+  background:
+    rgba(217, 181, 109, 0.06);
+
+}
+
+
+/* =========================================================
+   WALLET BUTTON
+   ========================================================= */
+
+.ev-connect-wallet {
+
+  height: 40px;
+
+  padding:
+    0 16px;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  gap: 8px;
+
+  flex-shrink: 0;
+
+  border:
+    1px solid
+    rgba(217, 181, 109, 0.25);
+
+  border-radius:
+    10px;
+
+  background:
+    rgba(217, 181, 109, 0.08);
+
+  color:
+    #e9cc8d;
+
+  font-size:
+    10px;
+
+  font-weight:
+    700;
+
+}
+
+
+.ev-connect-wallet:hover {
+
+  background:
+    rgba(217, 181, 109, 0.14);
+
+  border-color:
+    rgba(217, 181, 109, 0.45);
+
+  transform:
+    translateY(-1px);
+
+}
+
+
+.ev-wallet-icon {
+
+  font-size:
+    10px;
+
+  color:
+    #d9b56d;
+
+}
+
+
+/* =========================================================
+   PAGE CONTENT
+   ========================================================= */
+
+.ev-page-content {
+
+  width: 100%;
+
+  max-width: 1240px;
+
+  margin:
+    0 auto;
+
+  padding:
+    0 28px 90px;
+
+}
+
+
+/* =========================================================
+   PAGE HEADER
+   ========================================================= */
+
+.ev-page-header {
+
+  padding:
+    55px 0 35px;
+
+}
+
+
+.ev-page-header h1 {
+
+  margin-bottom:
+    10px;
+
+}
+
+
+.ev-page-header p {
+
+  max-width:
+    560px;
+
+  color:
+    #777e87;
+
+  font-size:
+    13px;
+
+  line-height:
+    1.7;
+
+}
+
+
+/* =========================================================
+   EYEBROW
+   ========================================================= */
+
+.ev-eyebrow {
+
+  display:
+    inline-flex;
+
+  align-items:
+    center;
+
+  gap:
+    8px;
+
+  margin-bottom:
+    12px;
+
+  color:
+    #d9b56d;
+
+  font-family:
+    "DM Mono",
+    monospace;
+
+  font-size:
+    9px;
+
+  letter-spacing:
+    0.13em;
+
+  text-transform:
+    uppercase;
+
+}
+
+
+.ev-eyebrow::before {
+
+  content: "";
+
+  width:
+    18px;
+
+  height:
+    1px;
+
+  background:
+    #d9b56d;
+
+}
+
+
+/* =========================================================
+   GENERIC CARD
+   ========================================================= */
+
+.ev-card {
+
+  border:
+    1px solid
+    rgba(255, 255, 255, 0.075);
+
+  border-radius:
+    20px;
+
+  background:
+    linear-gradient(
+      145deg,
+      rgba(255, 255, 255, 0.035),
+      rgba(255, 255, 255, 0.012)
+    );
+
+  box-shadow:
+    0 12px 35px
+    rgba(0, 0, 0, 0.20);
+
+}
+
+
+/* =========================================================
+   RESPONSIVE NAVBAR
+   ========================================================= */
+
+@media (max-width: 950px) {
+
+  .ev-navbar {
+
+    padding:
+      0 20px;
+
+    gap:
+      15px;
+
+  }
+
+
+  .ev-nav-links {
+
+    gap:
+      0;
+
+  }
+
+
+  .ev-nav-link {
+
+    padding:
+      8px 8px;
+
+    font-size:
+      10px;
+
+  }
+
+}
+
+
+@media (max-width: 760px) {
+
+  .ev-navbar {
+
+    height:
+      auto;
+
+    min-height:
+      68px;
+
+    flex-wrap:
+      wrap;
+
+    padding:
+      12px 16px;
+
+  }
+
+
+  .ev-nav-links {
+
+    order:
+      3;
+
+    width:
+      100%;
+
+    flex:
+      none;
+
+    overflow-x:
+      auto;
+
+    justify-content:
+      flex-start;
+
+    padding-bottom:
+      2px;
+
+  }
+
+
+  .ev-nav-link {
+
+    flex-shrink:
+      0;
+
+  }
+
+
+  .ev-page-content {
+
+    padding:
+      0 16px 60px;
+
+  }
+
+}
+
+
+@media (max-width: 480px) {
+
+  .ev-brand-tagline {
+
+    display:
+      none;
+
+  }
+
+
+  .ev-brand-mark {
+
+    width:
+      34px;
+
+    height:
+      34px;
+
+  }
+
+
+  .ev-brand-name {
+
+    font-size:
+      14px;
+
+  }
+
+
+  .ev-connect-wallet {
+
+    padding:
+      0 11px;
+
+    font-size:
+      9px;
+
+  }
+
+}
+/* =========================================================
+   DASHBOARD
+   ========================================================= */
+
+.ev-dashboard {
+  width: 100%;
+}
+
+
+/* =========================================================
+   ALERT
+   ========================================================= */
+
+.ev-alert {
+  margin-top: 24px;
+  padding: 14px 18px;
+  border-radius: 12px;
+  font-size: 12px;
+}
+
+.ev-alert-danger {
+  border: 1px solid rgba(255, 80, 80, 0.25);
+  background: rgba(255, 70, 70, 0.07);
+  color: #ff9b9b;
+}
+
+
+/* =========================================================
+   WELCOME
+   ========================================================= */
+
+.ev-welcome {
+  position: relative;
+  min-height: 650px;
+  padding: 130px 30px 100px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  overflow: hidden;
+}
+
+.ev-welcome-glow {
+  position: absolute;
+  width: 600px;
+  height: 600px;
+  top: -250px;
+  left: 50%;
+  transform: translateX(-50%);
+  border-radius: 50%;
+  background: rgba(217, 181, 109, 0.07);
+  filter: blur(100px);
+  pointer-events: none;
+}
+
+.ev-welcome h1 {
+  position: relative;
+  max-width: 800px;
+  margin: 15px auto;
+  font-size: clamp(42px, 6vw, 76px);
+  line-height: 1.03;
+  letter-spacing: -0.055em;
+}
+
+.ev-welcome h1 span {
+  color: #d9b56d;
+}
+
+.ev-welcome > p {
+  position: relative;
+  max-width: 560px;
+  margin: 15px auto 30px;
+  color: #777e87;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.ev-welcome-button {
+  position: relative;
+  margin-top: 15px;
+}
+
+.ev-welcome-meta {
+  position: relative;
+  display: flex;
+  gap: 22px;
+  margin-top: 28px;
+  color: #666d75;
+  font-family: "DM Mono", monospace;
+  font-size: 9px;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.ev-welcome-meta span {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.ev-welcome-meta i {
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: #65d69a;
+}
+
+
+/* =========================================================
+   PRIMARY BUTTON
+   ========================================================= */
+
+.ev-primary-button {
+  min-height: 48px;
+  padding: 0 19px;
+  border: 1px solid rgba(217, 181, 109, 0.45);
+  border-radius: 12px;
+  background: linear-gradient(
+    135deg,
+    #e4c98c,
+    #b8904c
+  );
+  color: #090a0b;
+  font-size: 11px;
+  font-weight: 800;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 25px;
+  box-shadow: 0 15px 40px rgba(217, 181, 109, 0.12);
+  transition: 180ms ease;
+}
+
+.ev-primary-button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 18px 45px rgba(217, 181, 109, 0.18);
+}
+
+.ev-button-arrow {
+  font-size: 16px;
+}
+
+
+/* =========================================================
+   NETWORK WARNING
+   ========================================================= */
+
+.ev-network-warning {
+  margin-top: 28px;
+  padding: 17px 20px;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  border: 1px solid rgba(238, 183, 74, 0.2);
+  border-radius: 15px;
+  background: rgba(238, 183, 74, 0.055);
+}
+
+.ev-warning-symbol {
+  width: 36px;
+  height: 36px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 10px;
+  background: rgba(238, 183, 74, 0.1);
+  color: #e4bd66;
+  font-weight: 800;
+}
+
+.ev-network-warning strong {
+  display: block;
+  color: #e6c77f;
+  font-size: 12px;
+}
+
+.ev-network-warning p {
+  margin-top: 3px;
+  color: #777e87;
+  font-size: 11px;
+}
+
+.ev-warning-button {
+  margin-left: auto;
+  padding: 10px 14px;
+  border: 1px solid rgba(217, 181, 109, 0.25);
+  border-radius: 9px;
+  background: rgba(217, 181, 109, 0.08);
+  color: #e3c681;
+  font-size: 10px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+
+/* =========================================================
+   DASHBOARD HEADER
+   ========================================================= */
+
+.ev-dashboard-header {
+  padding: 55px 0 32px;
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 30px;
+}
+
+.ev-dashboard-header h1 {
+  margin-top: 8px;
+  font-size: clamp(30px, 4vw, 46px);
+  line-height: 1.05;
+  letter-spacing: -0.045em;
+}
+
+.ev-dashboard-header h1 span {
+  color: #777e87;
+}
+
+.ev-dashboard-header p {
+  margin-top: 12px;
+  color: #707780;
+  font-size: 12px;
+}
+
+.ev-header-status {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.ev-network-status {
+  height: 38px;
+  padding: 0 12px;
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  border: 1px solid rgba(255,255,255,0.07);
+  border-radius: 10px;
+  background: rgba(255,255,255,0.025);
+  color: #9298a0;
+  font-size: 10px;
+}
+
+.ev-live-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #62d998;
+  box-shadow: 0 0 10px rgba(98, 217, 152, 0.6);
+}
+
+button.ev-wallet-address {
+  height: 38px;
+  padding: 0 12px;
+  border: 1px solid rgba(255,255,255,0.07);
+  border-radius: 10px;
+  background: rgba(255,255,255,0.025);
+  color: #aaaeb4;
+  font-family: "DM Mono", monospace;
+  font-size: 10px;
+  cursor: pointer;
+}
+
+.ev-copy-icon {
+  margin-left: 7px;
+  color: #d9b56d;
+}
+
+
+/* =========================================================
+   PORTFOLIO
+   ========================================================= */
+
+.ev-portfolio {
+  position: relative;
+  min-height: 280px;
+  padding: 34px;
+  display: flex;
+  justify-content: space-between;
+  overflow: hidden;
+  border: 1px solid rgba(217,181,109,0.16);
+  border-radius: 24px;
+  background:
+    linear-gradient(
+      135deg,
+      rgba(217,181,109,0.08),
+      rgba(255,255,255,0.025) 45%,
+      rgba(255,255,255,0.012)
+    );
+}
+
+.ev-portfolio-glow {
+  position: absolute;
+  width: 400px;
+  height: 400px;
+  right: -120px;
+  top: -220px;
+  border-radius: 50%;
+  background: rgba(217,181,109,0.09);
+  filter: blur(70px);
+}
+
+.ev-portfolio-main {
+  position: relative;
+  z-index: 1;
+}
+
+.ev-portfolio-label {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: #888e96;
+  font-family: "DM Mono", monospace;
+  font-size: 9px;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+}
+
+.ev-live-label {
+  color: #62d998;
+}
+
+.ev-portfolio-amount {
+  display: flex;
+  align-items: baseline;
+  margin-top: 18px;
+}
+
+.ev-dollar {
+  color: #d9b56d;
+  font-size: 28px;
+  font-weight: 500;
+}
+
+.ev-portfolio-amount strong {
+  margin-left: 4px;
+  color: #f3f1eb;
+  font-size: clamp(48px, 7vw, 76px);
+  line-height: 1;
+  letter-spacing: -0.06em;
+}
+
+.ev-portfolio-amount small {
+  margin-left: 10px;
+  color: #676e76;
+  font-family: "DM Mono", monospace;
+  font-size: 9px;
+}
+
+.ev-portfolio-note {
+  max-width: 400px;
+  margin-top: 15px;
+  color: #656c74;
+  font-size: 10px;
+  line-height: 1.7;
+}
+
+.ev-portfolio-side {
+  position: relative;
+  z-index: 1;
+  min-width: 180px;
+  align-self: flex-start;
+}
+
+.ev-portfolio-stat {
+  padding: 13px 0;
+  border-bottom: 1px solid rgba(255,255,255,0.06);
+}
+
+.ev-portfolio-stat span {
+  display: block;
+  margin-bottom: 5px;
+  color: #60666e;
+  font-family: "DM Mono", monospace;
+  font-size: 8px;
+  text-transform: uppercase;
+}
+
+.ev-portfolio-stat strong {
+  color: #c6c9cd;
+  font-size: 11px;
+}
+
+.ev-green {
+  color: #65d99a !important;
+}
+
+.ev-portfolio-lines {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  width: 55%;
+  height: 80px;
+  display: flex;
+  align-items: flex-end;
+  gap: 8px;
+  opacity: 0.45;
+}
+
+.ev-portfolio-lines span {
+  flex: 1;
+  border-radius: 3px 3px 0 0;
+  background: linear-gradient(
+    to top,
+    rgba(217,181,109,0.04),
+    rgba(217,181,109,0.22)
+  );
+}
+
+.ev-portfolio-lines span:nth-child(1) { height: 20%; }
+.ev-portfolio-lines span:nth-child(2) { height: 38%; }
+.ev-portfolio-lines span:nth-child(3) { height: 28%; }
+.ev-portfolio-lines span:nth-child(4) { height: 55%; }
+.ev-portfolio-lines span:nth-child(5) { height: 44%; }
+.ev-portfolio-lines span:nth-child(6) { height: 72%; }
+.ev-portfolio-lines span:nth-child(7) { height: 61%; }
+.ev-portfolio-lines span:nth-child(8) { height: 90%; }
+
+
+/* =========================================================
+   SECTION
+   ========================================================= */
+
+.ev-dashboard-section {
+  margin-top: 48px;
+}
+
+.ev-section-header {
+  margin-bottom: 20px;
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+}
+
+.ev-section-label {
+  margin-bottom: 6px;
+  color: #d0aa65;
+  font-family: "DM Mono", monospace;
+  font-size: 8px;
+  letter-spacing: 0.14em;
+}
+
+.ev-section-header h2 {
+  font-size: 21px;
+  letter-spacing: -0.03em;
+}
+
+.ev-section-count {
+  color: #5f666e;
+  font-family: "DM Mono", monospace;
+  font-size: 8px;
+  text-transform: uppercase;
+}
+
+
+/* =========================================================
+   ASSETS
+   ========================================================= */
+
+.ev-assets {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.ev-asset {
+  min-width: 0;
+  min-height: 210px;
+  padding: 21px;
+  display: flex;
+  flex-direction: column;
+  border: 1px solid rgba(255,255,255,0.065);
+  border-radius: 18px;
+  background: rgba(255,255,255,0.018);
+  transition: 180ms ease;
+}
+
+.ev-asset:hover {
+  transform: translateY(-3px);
+  border-color: rgba(217,181,109,0.18);
+  background: rgba(255,255,255,0.025);
+}
+
+.ev-asset-earo {
+  border-color: rgba(217,181,109,0.16);
+  background:
+    linear-gradient(
+      145deg,
+      rgba(217,181,109,0.06),
+      rgba(255,255,255,0.018)
+    );
+}
+
+.ev-asset-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.ev-token {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+}
+
+.ev-token-logo {
+  width: 42px;
+  height: 42px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 13px;
+  font-size: 17px;
+  font-weight: 800;
+}
+
+.ev-token-eth {
+  background: rgba(130,130,255,0.09);
+  color: #a9a8ff;
+}
+
+.ev-token-earo {
+  background: linear-gradient(145deg,#dfc37f,#9b7435);
+  color: #08090a;
+}
+
+.ev-token-usdt {
+  background: rgba(71,190,141,0.1);
+  color: #55d9a1;
+}
+
+.ev-token strong {
+  display: block;
+  color: #e7e8e9;
+  font-size: 12px;
+}
+
+.ev-token span {
+  display: block;
+  margin-top: 3px;
+  color: #656c74;
+  font-family: "DM Mono", monospace;
+  font-size: 8px;
+}
+
+.ev-token-tag {
+  padding: 5px 7px;
+  border: 1px solid rgba(255,255,255,0.06);
+  border-radius: 6px;
+  color: #666d75;
+  font-family: "DM Mono", monospace;
+  font-size: 7px;
+  text-transform: uppercase;
+}
+
+.ev-gold-tag {
+  border-color: rgba(217,181,109,0.18);
+  color: #b99758;
+}
+
+.ev-asset-value {
+  margin-top: auto;
+  padding-top: 30px;
+}
+
+.ev-asset-value strong {
+  color: #f1f0ec;
+  font-size: 27px;
+  letter-spacing: -0.04em;
+  word-break: break-word;
+}
+
+.ev-asset-value span {
+  margin-left: 7px;
+  color: #777e86;
+  font-family: "DM Mono", monospace;
+  font-size: 9px;
+}
+
+.ev-asset-footer {
+  margin-top: 18px;
+  padding-top: 13px;
+  display: flex;
+  justify-content: space-between;
+  border-top: 1px solid rgba(255,255,255,0.05);
+  color: #555c64;
+  font-family: "DM Mono", monospace;
+  font-size: 7px;
+}
+
+
+/* =========================================================
+   PRODUCT CARDS
+   ========================================================= */
+
+.ev-product-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.ev-product-card {
+  position: relative;
+  min-height: 235px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  border: 1px solid rgba(255,255,255,0.065);
+  border-radius: 18px;
+  background: rgba(255,255,255,0.018);
+  overflow: hidden;
+  transition: 200ms ease;
+}
+
+.ev-product-card:hover {
+  transform: translateY(-4px);
+  border-color: rgba(217,181,109,0.2);
+  background: rgba(217,181,109,0.035);
+}
+
+.ev-product-swap {
+  border-color: rgba(217,181,109,0.16);
+}
+
+.ev-product-icon {
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid rgba(217,181,109,0.13);
+  border-radius: 11px;
+  color: #d9b56d;
+  background: rgba(217,181,109,0.055);
+  font-size: 17px;
+}
+
+.ev-product-content {
+  margin-top: auto;
+}
+
+.ev-product-content > span {
+  color: #9d7e47;
+  font-family: "DM Mono", monospace;
+  font-size: 7px;
+  letter-spacing: 0.12em;
+}
+
+.ev-product-content h3 {
+  margin-top: 7px;
+  color: #eeeeeb;
+  font-size: 17px;
+}
+
+.ev-product-content p {
+  margin-top: 8px;
+  color: #686f77;
+  font-size: 9px;
+  line-height: 1.65;
+}
+
+.ev-product-arrow {
+  position: absolute;
+  right: 18px;
+  top: 20px;
+  color: #626970;
+  font-size: 16px;
+  transition: 180ms ease;
+}
+
+.ev-product-card:hover .ev-product-arrow {
+  color: #d9b56d;
+  transform: translateX(3px);
+}
+
+
+/* =========================================================
+   BOTTOM GRID
+   ========================================================= */
+
+.ev-bottom-grid {
+  margin-top: 48px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+}
+
+.ev-info-card {
+  padding: 23px;
+  border: 1px solid rgba(255,255,255,0.065);
+  border-radius: 18px;
+  background: rgba(255,255,255,0.018);
+}
+
+.ev-info-card-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.ev-info-card-header > div:first-child span {
+  color: #9d7e47;
+  font-family: "DM Mono", monospace;
+  font-size: 7px;
+  letter-spacing: 0.13em;
+}
+
+.ev-info-card h3 {
+  margin-top: 6px;
+  color: #e8e8e4;
+  font-size: 15px;
+}
+
+.ev-connected-badge {
+  padding: 7px 9px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  border-radius: 7px;
+  background: rgba(75,210,145,0.06);
+  color: #62d998;
+  font-family: "DM Mono", monospace;
+  font-size: 7px;
+}
+
+.ev-connected-badge i {
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: #62d998;
+}
+
+.ev-address-box {
+  padding: 14px;
+  border: 1px solid rgba(255,255,255,0.05);
+  border-radius: 10px;
+  background: rgba(0,0,0,0.14);
+}
+
+.ev-address-box span {
+  display: block;
+  margin-bottom: 8px;
+  color: #5f666e;
+  font-family: "DM Mono", monospace;
+  font-size: 7px;
+  text-transform: uppercase;
+}
+
+.ev-address-box strong {
+  color: #aeb2b7;
+  font-family: "DM Mono", monospace;
+  font-size: 10px;
+}
+
+.ev-address-box button {
+  float: right;
+  padding: 4px 7px;
+  border: 1px solid rgba(255,255,255,0.07);
+  border-radius: 5px;
+  background: transparent;
+  color: #8a9097;
+  font-size: 8px;
+  cursor: pointer;
+}
+
+.ev-info-row {
+  padding: 14px 0;
+  display: flex;
+  justify-content: space-between;
+  border-bottom: 1px solid rgba(255,255,255,0.05);
+}
+
+.ev-info-row span {
+  color: #626970;
+  font-size: 10px;
+}
+
+.ev-info-row strong {
+  color: #b9bdc2;
+  font-size: 10px;
+}
+
+
+/* =========================================================
+   PROTOCOL
+   ========================================================= */
+
+.ev-live-pill {
+  padding: 6px 8px;
+  border: 1px solid rgba(98,217,152,0.13);
+  border-radius: 6px;
+  color: #62d998;
+  font-family: "DM Mono", monospace;
+  font-size: 7px;
+}
+
+.ev-protocol-stat {
+  min-height: 55px;
+  padding: 8px 0;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  border-bottom: 1px solid rgba(255,255,255,0.05);
+}
+
+.ev-protocol-icon {
+  width: 30px;
+  height: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 8px;
+  background: rgba(217,181,109,0.06);
+  color: #c6a15e;
+}
+
+.ev-protocol-stat div:nth-child(2) {
+  flex: 1;
+}
+
+.ev-protocol-stat strong {
+  display: block;
+  color: #c9ccd0;
+  font-size: 10px;
+}
+
+.ev-protocol-stat span {
+  display: block;
+  margin-top: 2px;
+  color: #5e656d;
+  font-size: 8px;
+}
+
+.ev-status-online {
+  color: #62d998 !important;
+  font-family: "DM Mono", monospace;
+  font-size: 7px !important;
+}
+
+
+/* =========================================================
+   FOOTER
+   ========================================================= */
+
+.ev-dashboard-footer {
+  margin-top: 60px;
+  padding: 20px 0;
+  display: flex;
+  justify-content: space-between;
+  border-top: 1px solid rgba(255,255,255,0.05);
+  color: #4f565e;
+  font-family: "DM Mono", monospace;
+  font-size: 7px;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.ev-dashboard-footer span:first-child {
+  color: #9d7e47;
+}
+
+
+/* =========================================================
+   RESPONSIVE
+   ========================================================= */
+
+@media (max-width: 900px) {
+
+  .ev-dashboard-header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .ev-header-status {
+    width: 100%;
+  }
+
+  .ev-assets {
+    grid-template-columns: 1fr;
+  }
+
+  .ev-product-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .ev-bottom-grid {
+    grid-template-columns: 1fr;
+  }
+
+}
+
+
+@media (max-width: 650px) {
+
+  .ev-dashboard-header {
+    padding-top: 35px;
+  }
+
+  .ev-dashboard-header h1 {
+    font-size: 32px;
+  }
+
+  .ev-header-status {
+    flex-wrap: wrap;
+  }
+
+  .ev-portfolio {
+    min-height: 310px;
+    padding: 23px;
+    flex-direction: column;
+  }
+
+  .ev-portfolio-side {
+    margin-top: 25px;
+    min-width: 100%;
+  }
+
+  .ev-portfolio-lines {
+    width: 100%;
+  }
+
+  .ev-product-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .ev-product-card {
+    min-height: 190px;
+  }
+
+  .ev-dashboard-footer {
+    flex-direction: column;
+    gap: 8px;
+  }
+
+}
+
+
+@media (max-width: 450px) {
+
+  .ev-welcome {
+    min-height: 580px;
+    padding: 100px 15px 60px;
+  }
+
+  .ev-welcome h1 {
+    font-size: 40px;
+  }
+
+  .ev-welcome-meta {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .ev-network-warning {
+    align-items: flex-start;
+    flex-wrap: wrap;
+  }
+
+  .ev-warning-button {
+    width: 100%;
+    margin-left: 51px;
+  }
+
+  .ev-portfolio-amount strong {
+    font-size: 52px;
+  }
+
+}
+
+
+
+
+
+
+
+
+/* =========================================================
+   EAROVAULT — MINISWAP
+   APP.CSS
+   ========================================================= */
+
+
+/* =========================================================
+   PAGE
+   ========================================================= */
+
+.ev-swap-page {
+  width: 100%;
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: 42px 28px 70px;
+}
+
+
+/* =========================================================
+   PAGE HEADER
+   ========================================================= */
+
+.ev-swap-header {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 30px;
+  margin-bottom: 32px;
+}
+
+.ev-swap-header > div:first-child {
+  min-width: 0;
+}
+
+.ev-eyebrow {
+  margin: 0 0 10px;
+  color: var(--earo-gold);
+  font-family: var(--font-mono);
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.ev-swap-header h1 {
+  margin: 0;
+  color: var(--earo-white);
+  font-family: var(--font-display);
+  font-size: clamp(40px, 5vw, 58px);
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: -0.045em;
+}
+
+.ev-swap-header h1 span {
+  color: var(--earo-gold);
+}
+
+.ev-swap-description {
+  max-width: 620px;
+  margin-top: 14px;
+  color: var(--earo-text-secondary);
+  font-size: 16px;
+  line-height: 1.65;
+}
+
+
+/* =========================================================
+   NETWORK BADGE
+   ========================================================= */
+
+.ev-swap-network {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  flex-shrink: 0;
+
+  padding: 10px 15px;
+
+  border: 1px solid var(--earo-border);
+  border-radius: var(--radius-pill);
+
+  background: rgba(255, 255, 255, 0.025);
+
+  color: var(--earo-text-secondary);
+
+  font-family: var(--font-mono);
+  font-size: 12px;
+  font-weight: 500;
+
+  box-shadow: var(--shadow-sm);
+}
+
+
+/* =========================================================
+   STATUS DOT
+   ========================================================= */
+
+.ev-status-dot {
+  width: 8px;
+  height: 8px;
+  flex-shrink: 0;
+
+  border-radius: 50%;
+
+  background: var(--earo-green);
+
+  box-shadow:
+    0 0 0 4px rgba(54, 214, 160, 0.08),
+    0 0 14px rgba(54, 214, 160, 0.45);
+}
+
+
+/* =========================================================
+   ALERTS
+   ========================================================= */
+
+.ev-swap-alert {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+
+  width: 100%;
+  margin-bottom: 24px;
+  padding: 16px 18px;
+
+  border-radius: var(--radius-md);
+
+  background: rgba(255, 255, 255, 0.025);
+
+  border: 1px solid var(--earo-border);
+}
+
+.ev-swap-alert-error {
+  border-color: rgba(255, 102, 125, 0.28);
+  background: rgba(255, 102, 125, 0.06);
+}
+
+.ev-swap-alert-status {
+  border-color: rgba(54, 214, 160, 0.25);
+  background: rgba(54, 214, 160, 0.06);
+}
+
+.ev-swap-alert-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 34px;
+  height: 34px;
+  flex-shrink: 0;
+
+  border-radius: 50%;
+
+  background: rgba(255, 255, 255, 0.05);
+
+  color: var(--earo-gold);
+
+  font-size: 16px;
+  font-weight: 800;
+}
+
+.ev-swap-alert-error .ev-swap-alert-icon {
+  color: var(--earo-red);
+}
+
+.ev-swap-alert-status .ev-swap-alert-icon {
+  color: var(--earo-green);
+}
+
+.ev-swap-alert strong {
+  display: block;
+  margin-bottom: 3px;
+
+  color: var(--earo-text);
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.ev-swap-alert p {
+  color: var(--earo-text-secondary);
+  font-size: 13px;
+  line-height: 1.55;
+}
+
+
+/* =========================================================
+   MAIN LAYOUT
+   ========================================================= */
+
+.ev-swap-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.55fr) minmax(300px, 0.75fr);
+  align-items: start;
+  gap: 26px;
+}
+
+
+/* =========================================================
+   SWAP CARD
+   ========================================================= */
+
+.ev-swap-card {
+  width: 100%;
+  padding: 28px;
+
+  border: 1px solid var(--earo-border);
+  border-radius: var(--radius-xl);
+
+  background:
+    linear-gradient(
+      145deg,
+      rgba(255, 255, 255, 0.045),
+      rgba(255, 255, 255, 0.015)
+    );
+
+  box-shadow: var(--shadow-md);
+
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+}
+
+
+/* =========================================================
+   SWAP CARD HEADER
+   ========================================================= */
+
+.ev-swap-card-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+
+  margin-bottom: 25px;
+}
+
+.ev-swap-card-header h2 {
+  margin: 0;
+
+  color: var(--earo-white);
+
+  font-family: var(--font-display);
+  font-size: 25px;
+  font-weight: 700;
+  letter-spacing: -0.025em;
+}
+
+.ev-swap-card-header p {
+  margin-top: 6px;
+
+  color: var(--earo-text-muted);
+  font-size: 14px;
+}
+
+.ev-swap-settings {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 40px;
+  height: 40px;
+
+  border: 1px solid var(--earo-border);
+  border-radius: 12px;
+
+  background: rgba(255, 255, 255, 0.025);
+
+  color: var(--earo-text-secondary);
+
+  font-size: 18px;
+}
+
+
+/* =========================================================
+   TOKEN BOX
+   ========================================================= */
+
+.ev-token-box {
+  width: 100%;
+  padding: 20px;
+
+  border: 1px solid var(--earo-border);
+  border-radius: var(--radius-lg);
+
+  background:
+    linear-gradient(
+      145deg,
+      rgba(255, 255, 255, 0.035),
+      rgba(255, 255, 255, 0.012)
+    );
+
+  transition:
+    border-color var(--ease),
+    box-shadow var(--ease);
+}
+
+.ev-token-box:focus-within {
+  border-color: var(--earo-border-gold);
+
+  box-shadow:
+    0 0 0 3px rgba(217, 181, 109, 0.04);
+}
+
+.ev-token-box-output {
+  background:
+    linear-gradient(
+      145deg,
+      rgba(217, 181, 109, 0.035),
+      rgba(255, 255, 255, 0.012)
+    );
+}
+
+
+/* =========================================================
+   TOKEN BOX TOP
+   ========================================================= */
+
+.ev-token-box-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+
+  margin-bottom: 15px;
+}
+
+.ev-token-label {
+  color: var(--earo-text-muted);
+
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.ev-token-balance {
+  color: var(--earo-text-muted);
+
+  font-family: var(--font-mono);
+  font-size: 11px;
+}
+
+.ev-token-balance strong {
+  color: var(--earo-text-secondary);
+  font-weight: 500;
+}
+
+
+/* =========================================================
+   TOKEN INPUT ROW
+   ========================================================= */
+
+.ev-token-input-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+}
+
+
+/* =========================================================
+   TOKEN AMOUNT
+   ========================================================= */
+
+.ev-token-amount {
+  width: 100%;
+  min-width: 0;
+
+  border: none;
+  outline: none;
+
+  background: transparent;
+
+  color: var(--earo-white);
+
+  font-family: var(--font-display);
+  font-size: clamp(28px, 4vw, 38px);
+  font-weight: 600;
+
+  line-height: 1.15;
+  letter-spacing: -0.04em;
+}
+
+.ev-token-amount::placeholder {
+  color: var(--earo-text-faint);
+}
+
+.ev-token-amount:focus {
+  outline: none;
+}
+
+
+/* =========================================================
+   TOKEN SELECT
+   ========================================================= */
+
+.ev-token-select-wrap {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-shrink: 0;
+
+  min-width: 145px;
+  padding: 8px 11px;
+
+  border: 1px solid var(--earo-border);
+  border-radius: 14px;
+
+  background: rgba(255, 255, 255, 0.04);
+}
+
+.ev-token-select {
+  min-width: 72px;
+
+  border: none;
+  outline: none;
+
+  background: transparent;
+
+  color: var(--earo-text);
+
+  font-family: var(--font-display);
+  font-size: 15px;
+  font-weight: 700;
+
+  cursor: pointer;
+}
+
+.ev-token-select option {
+  background: #11151a;
+  color: white;
+}
+
+
+/* =========================================================
+   TOKEN ICON
+   ========================================================= */
+
+.ev-swap-token-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 34px;
+  height: 34px;
+  flex-shrink: 0;
+
+  border-radius: 50%;
+
+  font-family: var(--font-display);
+  font-size: 14px;
+  font-weight: 800;
+}
+
+.ev-swap-token-icon.ev-eth,
+.ev-mini-token.ev-eth {
+  background: rgba(255, 255, 255, 0.09);
+  color: #ffffff;
+}
+
+.ev-swap-token-icon.ev-earo,
+.ev-mini-token.ev-earo {
+  background: rgba(217, 181, 109, 0.13);
+  color: var(--earo-gold-light);
+  border: 1px solid rgba(217, 181, 109, 0.20);
+}
+
+.ev-swap-token-icon.ev-usdt,
+.ev-mini-token.ev-usdt {
+  background: rgba(54, 214, 160, 0.10);
+  color: var(--earo-green);
+  border: 1px solid rgba(54, 214, 160, 0.16);
+}
+
+
+/* =========================================================
+   TOKEN DESCRIPTION
+   ========================================================= */
+
+.ev-token-usd-row {
+  margin-top: 13px;
+
+  color: var(--earo-text-faint);
+
+  font-size: 12px;
+}
+
+
+/* =========================================================
+   SWITCH BUTTON AREA
+   ========================================================= */
+
+.ev-swap-switch-row {
+  position: relative;
+
+  display: flex;
+  justify-content: center;
+
+  height: 0;
+
+  z-index: 5;
+}
+
+.ev-swap-switch {
+  position: relative;
+  top: -19px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 40px;
+  height: 40px;
+
+  border: 1px solid var(--earo-border-gold);
+  border-radius: 50%;
+
+  background: #11151a;
+
+  color: var(--earo-gold-light);
+
+  font-size: 21px;
+  font-weight: 700;
+
+  box-shadow: var(--shadow-sm);
+}
+
+.ev-swap-switch:hover:not(:disabled) {
+  transform: rotate(180deg);
+
+  background: rgba(217, 181, 109, 0.08);
+
+  border-color: var(--earo-gold);
+}
+
+.ev-swap-switch:disabled {
+  cursor: not-allowed;
+}
+
+
+/* =========================================================
+   SWAP DETAILS
+   ========================================================= */
+
+.ev-swap-details {
+  margin-top: 25px;
+  padding: 5px 0;
+
+  border-top: 1px solid var(--earo-border);
+  border-bottom: 1px solid var(--earo-border);
+}
+
+.ev-swap-detail-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+
+  min-height: 48px;
+
+  color: var(--earo-text-muted);
+
+  font-size: 13px;
+}
+
+.ev-swap-detail-row strong {
+  color: var(--earo-text-secondary);
+
+  font-family: var(--font-mono);
+  font-size: 12px;
+  font-weight: 500;
+
+  text-align: right;
+}
+
+
+/* =========================================================
+   SLIPPAGE
+   ========================================================= */
+
+.ev-slippage-control {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+
+  padding: 6px 10px;
+
+  border: 1px solid var(--earo-border);
+  border-radius: 9px;
+
+  background: rgba(255, 255, 255, 0.025);
+}
+
+.ev-slippage-control input {
+  width: 50px;
+
+  padding: 0;
+
+  border: none;
+  outline: none;
+
+  background: transparent;
+
+  color: var(--earo-text);
+
+  font-family: var(--font-mono);
+  font-size: 12px;
+  text-align: right;
+}
+
+.ev-slippage-control span {
+  color: var(--earo-text-muted);
+
+  font-family: var(--font-mono);
+  font-size: 12px;
+}
+
+
+/* =========================================================
+   MAIN SWAP BUTTON
+   ========================================================= */
+
+.ev-main-swap-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+
+  width: 100%;
+  min-height: 58px;
+
+  margin-top: 25px;
+  padding: 0 22px;
+
+  border-radius: var(--radius-md);
+
+  background:
+    linear-gradient(
+      135deg,
+      var(--earo-gold-light),
+      var(--earo-gold)
+    );
+
+  color: #090a0c;
+
+  font-family: var(--font-display);
+  font-size: 15px;
+  font-weight: 700;
+
+  box-shadow:
+    0 15px 45px rgba(217, 181, 109, 0.12);
+}
+
+.ev-main-swap-btn:hover:not(:disabled) {
+  transform: translateY(-2px);
+
+  box-shadow:
+    0 20px 50px rgba(217, 181, 109, 0.22);
+}
+
+.ev-main-swap-btn:active:not(:disabled) {
+  transform: translateY(0);
+}
+
+.ev-main-swap-btn:disabled {
+  background: #252a30;
+
+  color: #686f77;
+
+  box-shadow: none;
+}
+
+
+/* =========================================================
+   SPINNER
+   ========================================================= */
+
+.ev-spinner {
+  width: 18px;
+  height: 18px;
+
+  border: 2px solid rgba(0, 0, 0, 0.18);
+  border-top-color: #090a0c;
+
+  border-radius: 50%;
+
+  animation: earo-spin 0.8s linear infinite;
+}
+
+@keyframes earo-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+
+/* =========================================================
+   WALLET MESSAGE
+   ========================================================= */
+
+.ev-swap-wallet-message {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+
+  margin-top: 15px;
+
+  color: var(--earo-text-muted);
+
+  font-size: 12px;
+  text-align: center;
+}
+
+.ev-swap-wallet-message span {
+  color: var(--earo-gold);
+}
+
+
+/* =========================================================
+   SIDE INFORMATION
+   ========================================================= */
+
+.ev-swap-info {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+
+/* =========================================================
+   INFO CARD
+   ========================================================= */
+
+.ev-swap-info-card {
+  padding: 22px;
+
+  border: 1px solid var(--earo-border);
+  border-radius: var(--radius-lg);
+
+  background:
+    linear-gradient(
+      145deg,
+      rgba(255, 255, 255, 0.035),
+      rgba(255, 255, 255, 0.012)
+    );
+
+  box-shadow: var(--shadow-sm);
+}
+
+
+/* =========================================================
+   INFO CARD HEADING
+   ========================================================= */
+
+.ev-info-card-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+
+  margin-bottom: 20px;
+
+  color: var(--earo-text-secondary);
+
+  font-size: 13px;
+  font-weight: 600;
+}
+
+
+/* =========================================================
+   LIVE BADGE
+   ========================================================= */
+
+.ev-live-badge {
+  padding: 5px 8px;
+
+  border: 1px solid rgba(54, 214, 160, 0.18);
+  border-radius: 999px;
+
+  background: var(--earo-green-bg);
+
+  color: var(--earo-green);
+
+  font-family: var(--font-mono);
+  font-size: 9px;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+}
+
+
+/* =========================================================
+   POOL
+   ========================================================= */
+
+.ev-pool-line {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+
+  padding-bottom: 20px;
+
+  border-bottom: 1px solid var(--earo-border);
+}
+
+.ev-pool-icons {
+  display: flex;
+  align-items: center;
+  padding-right: 5px;
+}
+
+.ev-pool-icons .ev-mini-token + .ev-mini-token {
+  margin-left: -8px;
+}
+
+.ev-mini-token {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 34px;
+  height: 34px;
+
+  border-radius: 50%;
+
+  font-family: var(--font-display);
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.ev-pool-line > div:last-child {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.ev-pool-line strong {
+  color: var(--earo-text);
+
+  font-family: var(--font-display);
+  font-size: 15px;
+}
+
+.ev-pool-line span {
+  color: var(--earo-text-muted);
+  font-size: 11px;
+}
+
+
+/* =========================================================
+   INFO STAT
+   ========================================================= */
+
+.ev-info-stat {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  padding-top: 16px;
+
+  color: var(--earo-text-muted);
+
+  font-size: 12px;
+}
+
+.ev-info-stat strong {
+  color: var(--earo-text-secondary);
+
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 500;
+}
+
+.ev-info-stat:first-of-type strong {
+  color: var(--earo-green);
+}
+
+
+/* =========================================================
+   SECURITY CARD
+   ========================================================= */
+
+.ev-security-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+}
+
+.ev-security-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 36px;
+  height: 36px;
+  flex-shrink: 0;
+
+  border-radius: 11px;
+
+  background: var(--earo-green-bg);
+
+  color: var(--earo-green);
+
+  font-size: 16px;
+  font-weight: 800;
+}
+
+.ev-security-card strong {
+  display: block;
+
+  margin-bottom: 5px;
+
+  color: var(--earo-text);
+
+  font-size: 14px;
+}
+
+.ev-security-card p {
+  color: var(--earo-text-muted);
+
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+
+/* =========================================================
+   SUPPORTED TOKENS
+   ========================================================= */
+
+.ev-supported-token {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+
+  padding: 12px 0;
+
+  border-bottom: 1px solid var(--earo-border);
+}
+
+.ev-supported-token:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.ev-supported-token:first-of-type {
+  padding-top: 0;
+}
+
+.ev-supported-token > div {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.ev-supported-token strong {
+  color: var(--earo-text);
+
+  font-family: var(--font-display);
+  font-size: 14px;
+}
+
+.ev-supported-token span:not(.ev-mini-token) {
+  color: var(--earo-text-muted);
+
+  font-family: var(--font-mono);
+  font-size: 10px;
+}
+
+
+/* =========================================================
+   GLOBAL FINANCIAL NUMBERS
+   ========================================================= */
+
+.ev-number,
+.ev-balance,
+.ev-amount,
+.ev-price,
+.ev-portfolio-value {
+  font-family: var(--font-display);
+  font-variant-numeric: tabular-nums;
+}
+
+
+/* =========================================================
+   RESPONSIVE — TABLET
+   ========================================================= */
+
+@media (max-width: 950px) {
+
+  .ev-swap-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .ev-swap-info {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+}
+
+
+/* =========================================================
+   RESPONSIVE — MOBILE
+   ========================================================= */
+
+@media (max-width: 700px) {
+
+  .ev-swap-page {
+    padding: 28px 16px 50px;
+  }
+
+  .ev-swap-header {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 18px;
+    margin-bottom: 25px;
+  }
+
+  .ev-swap-header h1 {
+    font-size: 40px;
+  }
+
+  .ev-swap-description {
+    font-size: 14px;
+  }
+
+  .ev-swap-network {
+    align-self: flex-start;
+  }
+
+  .ev-swap-card {
+    padding: 20px;
+    border-radius: 20px;
+  }
+
+  .ev-swap-card-header {
+    margin-bottom: 20px;
+  }
+
+  .ev-swap-card-header h2 {
+    font-size: 22px;
+  }
+
+  .ev-token-box {
+    padding: 16px;
+  }
+
+  .ev-token-input-row {
+    gap: 10px;
+  }
+
+  .ev-token-amount {
+    font-size: 28px;
+  }
+
+  .ev-token-select-wrap {
+    min-width: 122px;
+    padding: 7px 9px;
+  }
+
+  .ev-token-select {
+    font-size: 14px;
+  }
+
+  .ev-swap-info {
+    grid-template-columns: 1fr;
+  }
+
+}
+
+
+/* =========================================================
+   RESPONSIVE — SMALL PHONE
+   ========================================================= */
+
+@media (max-width: 480px) {
+
+  .ev-swap-page {
+    padding: 22px 12px 40px;
+  }
+
+  .ev-swap-header h1 {
+    font-size: 35px;
+  }
+
+  .ev-swap-description {
+    font-size: 13px;
+  }
+
+  .ev-swap-card {
+    padding: 16px;
+  }
+
+  .ev-token-box {
+    padding: 14px;
+  }
+
+  .ev-token-box-top {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 6px;
+  }
+
+  .ev-token-input-row {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .ev-token-amount {
+    width: 100%;
+    font-size: 30px;
+  }
+
+  .ev-token-select-wrap {
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  .ev-token-select {
+    width: 100%;
+  }
+
+  .ev-swap-detail-row {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 7px;
+    padding: 10px 0;
+  }
+
+  .ev-swap-detail-row strong {
+    text-align: left;
+  }
+
+  .ev-slippage-control {
+    align-self: flex-start;
+  }
+
+  .ev-main-swap-btn {
+    min-height: 56px;
+    font-size: 14px;
+  }
+
+}
+
+
+/* =========================================================
+   ACCESSIBILITY
+   ========================================================= */
+
+.ev-main-swap-btn:focus-visible,
+.ev-swap-switch:focus-visible,
+.ev-token-select:focus-visible,
+.ev-token-amount:focus-visible {
+  outline: 2px solid var(--earo-gold);
+  outline-offset: 3px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+/* =========================================================
+   EAROVAULT — LIQUIDITY PAGE
+   ========================================================= */
+
+.ev-liquidity-page {
+  width: 100%;
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: 42px 28px 80px;
+}
+
+
+/* =========================================================
+   PAGE HEADER
+   ========================================================= */
+
+.ev-liquidity-page > h1 {
+  margin-bottom: 8px;
+  font-family: var(--font-display);
+  font-size: clamp(34px, 4vw, 52px);
+  font-weight: 700;
+  line-height: 1.1;
+  letter-spacing: -0.04em;
+  color: var(--earo-white);
+}
+
+.ev-liquidity-page > p {
+  margin-bottom: 36px;
+  font-size: 16px;
+  line-height: 1.6;
+  color: var(--earo-text-secondary);
+}
+
+
+/* =========================================================
+   STATUS / ERROR MESSAGES
+   ========================================================= */
+
+.ev-liquidity-message,
+.ev-liquidity-error {
+  width: 100%;
+  margin-bottom: 22px;
+  padding: 16px 18px;
+  border-radius: var(--radius-md);
+  font-size: 14px;
+}
+
+.ev-liquidity-message {
+  border: 1px solid rgba(54, 214, 160, 0.20);
+  background: rgba(54, 214, 160, 0.07);
+  color: var(--earo-green);
+}
+
+.ev-liquidity-message p {
+  color: var(--earo-green);
+}
+
+.ev-liquidity-error {
+  border: 1px solid rgba(255, 102, 125, 0.22);
+  background: rgba(255, 102, 125, 0.07);
+  color: var(--earo-red);
+}
+
+.ev-liquidity-error p {
+  color: var(--earo-red);
+}
+
+
+/* =========================================================
+   LIQUIDITY POOL SECTION
+   ========================================================= */
+
+.ev-liquidity-page > section {
+  position: relative;
+  width: 100%;
+  margin-bottom: 28px;
+  padding: 28px;
+  overflow: hidden;
+
+  background:
+    linear-gradient(
+      145deg,
+      rgba(255, 255, 255, 0.045),
+      rgba(255, 255, 255, 0.015)
+    );
+
+  border: 1px solid var(--earo-border);
+  border-radius: var(--radius-xl);
+
+  box-shadow: var(--shadow-md);
+
+  transition:
+    border-color var(--ease),
+    transform var(--ease),
+    box-shadow var(--ease);
+}
+
+.ev-liquidity-page > section:hover {
+  border-color: var(--earo-border-light);
+  box-shadow: var(--shadow-lg);
+}
+
+
+/* =========================================================
+   GOLD TOP ACCENT
+   ========================================================= */
+
+.ev-liquidity-page > section::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 28px;
+  right: 28px;
+  height: 1px;
+
+  background:
+    linear-gradient(
+      90deg,
+      transparent,
+      rgba(217, 181, 109, 0.65),
+      transparent
+    );
+
+  opacity: 0.8;
+}
+
+
+/* =========================================================
+   POOL TITLE
+   ========================================================= */
+
+.ev-liquidity-page > section > h2 {
+  margin-bottom: 24px;
+
+  font-family: var(--font-display);
+  font-size: 25px;
+  font-weight: 700;
+  letter-spacing: -0.025em;
+
+  color: var(--earo-white);
+}
+
+
+/* =========================================================
+   INNER CARDS
+   ========================================================= */
+
+.ev-liquidity-page > section > div {
+  padding: 22px;
+  margin-top: 18px;
+
+  background:
+    rgba(255, 255, 255, 0.018);
+
+  border: 1px solid var(--earo-border);
+  border-radius: var(--radius-lg);
+
+  transition:
+    border-color var(--ease),
+    background var(--ease);
+}
+
+.ev-liquidity-page > section > div:hover {
+  border-color: var(--earo-border-light);
+  background: rgba(255, 255, 255, 0.025);
+}
+
+
+/* =========================================================
+   INNER CARD HEADINGS
+   ========================================================= */
+
+.ev-liquidity-page > section > div > h3 {
+  margin-bottom: 16px;
+
+  font-family: var(--font-display);
+  font-size: 16px;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+
+  color: var(--earo-white);
+}
+
+
+/* =========================================================
+   RESERVE / POSITION TEXT
+   ========================================================= */
+
+.ev-liquidity-page > section > div > p {
+  margin-bottom: 10px;
+
+  font-size: 14px;
+  line-height: 1.6;
+
+  color: var(--earo-text-secondary);
+}
+
+.ev-liquidity-page > section > div > p:last-child {
+  margin-bottom: 0;
+}
+
+
+/* =========================================================
+   IMPORTANT VALUES
+   ========================================================= */
+
+.ev-liquidity-page > section > div > p strong {
+  color: var(--earo-white);
+}
+
+
+/* =========================================================
+   INPUTS
+   ========================================================= */
+
+.ev-liquidity-page input {
+  width: 100%;
+  height: 50px;
+
+  margin-top: 10px;
+  padding: 0 15px;
+
+  border: 1px solid var(--earo-border);
+  border-radius: var(--radius-md);
+
+  background:
+    rgba(0, 0, 0, 0.22);
+
+  color: var(--earo-white);
+
+  font-family: var(--font-body);
+  font-size: 14px;
+
+  outline: none;
+
+  transition:
+    border-color var(--ease),
+    background var(--ease),
+    box-shadow var(--ease);
+}
+
+.ev-liquidity-page input::placeholder {
+  color: var(--earo-text-muted);
+}
+
+.ev-liquidity-page input:hover {
+  border-color: var(--earo-border-light);
+}
+
+.ev-liquidity-page input:focus {
+  border-color: var(--earo-border-gold);
+
+  background:
+    rgba(217, 181, 109, 0.035);
+
+  box-shadow:
+    0 0 0 3px
+    rgba(217, 181, 109, 0.06);
+}
+
+
+/* =========================================================
+   BUTTON GROUP
+   ========================================================= */
+
+.ev-liquidity-page button {
+  min-height: 46px;
+
+  margin-top: 12px;
+  margin-right: 8px;
+  padding: 0 20px;
+
+  border: 1px solid var(--earo-border);
+  border-radius: var(--radius-md);
+
+  background:
+    rgba(255, 255, 255, 0.025);
+
+  color: var(--earo-text);
+
+  font-family: var(--font-body);
+  font-size: 13px;
+  font-weight: 700;
+
+  transition:
+    transform var(--ease),
+    background var(--ease),
+    border-color var(--ease),
+    color var(--ease),
+    box-shadow var(--ease),
+    opacity var(--ease);
+}
+
+
+/* =========================================================
+   BUTTON HOVER
+   ========================================================= */
+
+.ev-liquidity-page button:hover:not(:disabled) {
+  transform: translateY(-1px);
+
+  border-color:
+    var(--earo-border-gold);
+
+  background:
+    var(--earo-gold-transparent);
+
+  color:
+    var(--earo-gold-light);
+
+  box-shadow:
+    var(--shadow-gold);
+}
+
+
+/* =========================================================
+   DISABLED BUTTON
+   ========================================================= */
+
+.ev-liquidity-page button:disabled {
+  cursor: not-allowed;
+  opacity: 0.45;
+  transform: none;
+}
+
+
+/* =========================================================
+   APPROVE BUTTON
+   ========================================================= */
+
+.ev-liquidity-page button:first-of-type {
+  background:
+    linear-gradient(
+      135deg,
+      rgba(217, 181, 109, 0.13),
+      rgba(217, 181, 109, 0.055)
+    );
+
+  border-color:
+    rgba(217, 181, 109, 0.22);
+}
+
+
+/* =========================================================
+   LIQUIDITY ACTION BUTTON
+   ========================================================= */
+
+.ev-liquidity-page
+  > section
+  > div
+  > button:last-child {
+
+  background:
+    linear-gradient(
+      135deg,
+      var(--earo-gold-light),
+      var(--earo-gold)
+    );
+
+  border-color:
+    transparent;
+
+  color:
+    #090a0c;
+
+  font-weight:
+    800;
+
+  box-shadow:
+    var(--shadow-gold);
+}
+
+.ev-liquidity-page
+  > section
+  > div
+  > button:last-child:hover:not(:disabled) {
+
+  background:
+    linear-gradient(
+      135deg,
+      #f5dda3,
+      var(--earo-gold-light)
+    );
+
+  color:
+    #090a0c;
+
+  box-shadow:
+    0 18px 45px
+    rgba(217, 181, 109, 0.22);
+}
+
+
+/* =========================================================
+   REMOVE LIQUIDITY BUTTON
+   ========================================================= */
+
+.ev-liquidity-page
+  > section
+  > div:last-child
+  > button {
+
+  background:
+    rgba(255, 102, 125, 0.055);
+
+  border-color:
+    rgba(255, 102, 125, 0.18);
+
+  color:
+    var(--earo-red);
+}
+
+.ev-liquidity-page
+  > section
+  > div:last-child
+  > button:hover:not(:disabled) {
+
+  background:
+    rgba(255, 102, 125, 0.10);
+
+  border-color:
+    rgba(255, 102, 125, 0.35);
+
+  color:
+    #ff8092;
+
+  box-shadow:
+    0 12px 35px
+    rgba(255, 102, 125, 0.08);
+}
+
+
+/* =========================================================
+   LOADING STATE
+   ========================================================= */
+
+.ev-liquidity-loading {
+  min-height: 50vh;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  flex-direction: column;
+  gap: 12px;
+
+  color: var(--earo-text-secondary);
+}
+
+.ev-liquidity-loading h1 {
+  color: var(--earo-white);
+}
+
+
+/* =========================================================
+   POOL VALUE HIGHLIGHT
+   ========================================================= */
+
+.ev-liquidity-page
+  > section:first-of-type
+  > div:first-of-type
+  > p:first-of-type {
+
+  color:
+    var(--earo-gold-light);
+}
+
+
+/* =========================================================
+   RESPONSIVE — TABLET
+   ========================================================= */
+
+@media (min-width: 900px) {
+
+  .ev-liquidity-page
+    > section
+    > div:nth-child(2),
+  .ev-liquidity-page
+    > section
+    > div:nth-child(3) {
+
+    display: inline-block;
+    vertical-align: top;
+    width: calc(50% - 10px);
+  }
+
+  .ev-liquidity-page
+    > section
+    > div:nth-child(3) {
+
+    margin-left: 16px;
+  }
+
+}
+
+
+/* =========================================================
+   RESPONSIVE — MOBILE
+   ========================================================= */
+
+@media (max-width: 700px) {
+
+  .ev-liquidity-page {
+    padding: 28px 16px 60px;
+  }
+
+  .ev-liquidity-page > h1 {
+    font-size: 34px;
+  }
+
+  .ev-liquidity-page > p {
+    font-size: 14px;
+    margin-bottom: 26px;
+  }
+
+  .ev-liquidity-page > section {
+    padding: 20px;
+    border-radius: var(--radius-lg);
+  }
+
+  .ev-liquidity-page > section::before {
+    left: 20px;
+    right: 20px;
+  }
+
+  .ev-liquidity-page > section > h2 {
+    font-size: 22px;
+  }
+
+  .ev-liquidity-page > section > div {
+    padding: 18px;
+  }
+
+  .ev-liquidity-page button {
+    width: 100%;
+    margin-right: 0;
+  }
+
+}
+
+
+/* =========================================================
+   VERY SMALL SCREENS
+   ========================================================= */
+
+@media (max-width: 420px) {
+
+  .ev-liquidity-page {
+    padding-left: 12px;
+    padding-right: 12px;
+  }
+
+  .ev-liquidity-page > section {
+    padding: 16px;
+  }
+
+  .ev-liquidity-page > section > div {
+    padding: 15px;
+  }
+
+}
+
+
+
+
+/* =========================================================
+   EAROVAULT — VAULT PAGE
+   ========================================================= */
+
+.vault-page {
+  width: 100%;
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: 42px 28px 80px;
+  color: var(--earo-text);
+}
+
+
+/* =========================================================
+   HEADER
+   ========================================================= */
+
+.vault-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 24px;
+  margin-bottom: 28px;
+}
+
+.vault-header h1 {
+  margin: 0 0 8px;
+
+  font-family: var(--font-display);
+  font-size: clamp(36px, 4vw, 52px);
+  font-weight: 700;
+  line-height: 1.1;
+  letter-spacing: -0.04em;
+
+  color: var(--earo-white);
+}
+
+.vault-header p {
+  margin: 0;
+
+  max-width: 620px;
+
+  font-size: 16px;
+  line-height: 1.6;
+
+  color: var(--earo-text-secondary);
+}
+
+
+/* =========================================================
+   WALLET ADDRESS
+   ========================================================= */
+
+.vault-wallet {
+  flex-shrink: 0;
+
+  padding: 10px 15px;
+
+  border: 1px solid var(--earo-border);
+  border-radius: 999px;
+
+  background: rgba(255, 255, 255, 0.025);
+
+  color: var(--earo-gold-light);
+
+  font-family: var(--font-body);
+  font-size: 13px;
+  font-weight: 700;
+
+  box-shadow: var(--shadow-sm);
+}
+
+
+/* =========================================================
+   MESSAGES
+   ========================================================= */
+
+.vault-message {
+  width: 100%;
+  margin-bottom: 22px;
+  padding: 15px 18px;
+
+  border-radius: var(--radius-md);
+
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.vault-message.error {
+  border: 1px solid rgba(255, 102, 125, 0.22);
+  background: rgba(255, 102, 125, 0.07);
+  color: var(--earo-red);
+}
+
+.vault-message.success {
+  border: 1px solid rgba(54, 214, 160, 0.20);
+  background: rgba(54, 214, 160, 0.07);
+  color: var(--earo-green);
+}
+
+
+/* =========================================================
+   VAULT STATS
+   ========================================================= */
+
+.vault-stats {
+  display: grid;
+
+  grid-template-columns:
+    repeat(4, minmax(0, 1fr));
+
+  gap: 16px;
+
+  margin-bottom: 28px;
+}
+
+
+/* =========================================================
+   STAT CARD
+   ========================================================= */
+
+.vault-stat-card {
+  position: relative;
+
+  min-height: 145px;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+
+  padding: 22px;
+
+  overflow: hidden;
+
+  background:
+    linear-gradient(
+      145deg,
+      rgba(255, 255, 255, 0.045),
+      rgba(255, 255, 255, 0.012)
+    );
+
+  border: 1px solid var(--earo-border);
+  border-radius: var(--radius-lg);
+
+  box-shadow: var(--shadow-md);
+
+  transition:
+    transform var(--ease),
+    border-color var(--ease),
+    box-shadow var(--ease);
+}
+
+.vault-stat-card::before {
+  content: "";
+
+  position: absolute;
+
+  top: 0;
+  left: 18px;
+  right: 18px;
+
+  height: 1px;
+
+  background:
+    linear-gradient(
+      90deg,
+      transparent,
+      rgba(217, 181, 109, 0.65),
+      transparent
+    );
+}
+
+.vault-stat-card:hover {
+  transform: translateY(-2px);
+
+  border-color: var(--earo-border-light);
+
+  box-shadow: var(--shadow-lg);
+}
+
+
+/* =========================================================
+   STAT LABEL
+   ========================================================= */
+
+.vault-stat-card span {
+  margin-bottom: 10px;
+
+  font-size: 12px;
+  font-weight: 700;
+
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+
+  color: var(--earo-text-muted);
+}
+
+
+/* =========================================================
+   STAT VALUE
+   ========================================================= */
+
+.vault-stat-card strong {
+  display: block;
+
+  margin-bottom: 7px;
+
+  font-family: var(--font-display);
+  font-size: 25px;
+  font-weight: 700;
+
+  letter-spacing: -0.025em;
+
+  color: var(--earo-white);
+
+  word-break: break-word;
+}
+
+
+/* =========================================================
+   STAT DESCRIPTION
+   ========================================================= */
+
+.vault-stat-card small {
+  font-size: 12px;
+  color: var(--earo-text-secondary);
+}
+
+
+/* =========================================================
+   MAIN VAULT CARD
+   ========================================================= */
+
+.vault-card {
+  position: relative;
+
+  width: 100%;
+  max-width: 680px;
+
+  margin: 0 auto 38px;
+  padding: 30px;
+
+  background:
+    linear-gradient(
+      145deg,
+      rgba(255, 255, 255, 0.05),
+      rgba(255, 255, 255, 0.015)
+    );
+
+  border: 1px solid var(--earo-border);
+  border-radius: var(--radius-xl);
+
+  box-shadow: var(--shadow-lg);
+}
+
+.vault-card::before {
+  content: "";
+
+  position: absolute;
+
+  top: 0;
+  left: 30px;
+  right: 30px;
+
+  height: 1px;
+
+  background:
+    linear-gradient(
+      90deg,
+      transparent,
+      rgba(217, 181, 109, 0.75),
+      transparent
+    );
+}
+
+
+/* =========================================================
+   DEPOSIT / WITHDRAW TABS
+   ========================================================= */
+
+.vault-tabs {
+  display: grid;
+
+  grid-template-columns: 1fr 1fr;
+
+  gap: 6px;
+
+  padding: 5px;
+
+  margin-bottom: 28px;
+
+  background: rgba(0, 0, 0, 0.20);
+
+  border: 1px solid var(--earo-border);
+  border-radius: var(--radius-md);
+}
+
+.vault-tabs button {
+  height: 46px;
+
+  border: 0;
+  border-radius: 8px;
+
+  background: transparent;
+
+  color: var(--earo-text-secondary);
+
+  font-family: var(--font-body);
+  font-size: 14px;
+  font-weight: 700;
+
+  cursor: pointer;
+
+  transition:
+    background var(--ease),
+    color var(--ease),
+    box-shadow var(--ease);
+}
+
+.vault-tabs button:hover {
+  color: var(--earo-white);
+}
+
+.vault-tabs button.active {
+  background:
+    linear-gradient(
+      135deg,
+      var(--earo-gold-light),
+      var(--earo-gold)
+    );
+
+  color: #090a0c;
+
+  box-shadow: var(--shadow-gold);
+}
+
+
+/* =========================================================
+   VAULT FIELD
+   ========================================================= */
+
+.vault-field {
+  margin-bottom: 20px;
+}
+
+.vault-field label {
+  display: block;
+
+  margin-bottom: 9px;
+
+  font-size: 13px;
+  font-weight: 700;
+
+  color: var(--earo-white);
+}
+
+
+/* =========================================================
+   TOKEN SELECT
+   ========================================================= */
+
+.vault-field select {
+  width: 100%;
+  height: 52px;
+
+  padding: 0 15px;
+
+  border: 1px solid var(--earo-border);
+  border-radius: var(--radius-md);
+
+  background:
+    rgba(0, 0, 0, 0.25);
+
+  color: var(--earo-white);
+
+  font-family: var(--font-body);
+  font-size: 14px;
+  font-weight: 600;
+
+  outline: none;
+
+  cursor: pointer;
+
+  transition:
+    border-color var(--ease),
+    box-shadow var(--ease),
+    background var(--ease);
+}
+
+.vault-field select:hover {
+  border-color: var(--earo-border-light);
+}
+
+.vault-field select:focus {
+  border-color: var(--earo-border-gold);
+
+  box-shadow:
+    0 0 0 3px
+    rgba(217, 181, 109, 0.06);
+}
+
+.vault-field select option {
+  background: #111318;
+  color: #ffffff;
+}
+
+
+/* =========================================================
+   AMOUNT LABEL
+   ========================================================= */
+
+.amount-label {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  gap: 15px;
+
+  margin-bottom: 9px;
+}
+
+.amount-label label {
+  margin: 0;
+}
+
+.amount-label span {
+  font-size: 12px;
+  color: var(--earo-text-muted);
+}
+
+
+/* =========================================================
+   AMOUNT INPUT
+   ========================================================= */
+
+.amount-input {
+  display: flex;
+  align-items: center;
+
+  width: 100%;
+  height: 62px;
+
+  padding: 0 16px;
+
+  border: 1px solid var(--earo-border);
+  border-radius: var(--radius-md);
+
+  background:
+    rgba(0, 0, 0, 0.22);
+
+  transition:
+    border-color var(--ease),
+    background var(--ease),
+    box-shadow var(--ease);
+}
+
+.amount-input:focus-within {
+  border-color: var(--earo-border-gold);
+
+  background:
+    rgba(217, 181, 109, 0.035);
+
+  box-shadow:
+    0 0 0 3px
+    rgba(217, 181, 109, 0.06);
+}
+
+.amount-input input {
+  flex: 1;
+
+  width: 100%;
+
+  padding: 0;
+
+  border: 0;
+  outline: none;
+
+  background: transparent;
+
+  color: var(--earo-white);
+
+  font-family: var(--font-display);
+  font-size: 24px;
+  font-weight: 700;
+}
+
+.amount-input input::placeholder {
+  color: var(--earo-text-muted);
+}
+
+.amount-input input::-webkit-outer-spin-button,
+.amount-input input::-webkit-inner-spin-button {
+  margin: 0;
+}
+
+
+/* =========================================================
+   TOKEN NAME BESIDE AMOUNT
+   ========================================================= */
+
+.amount-input > span {
+  margin-left: 12px;
+
+  color: var(--earo-gold-light);
+
+  font-size: 13px;
+  font-weight: 800;
+}
+
+
+/* =========================================================
+   MAX BUTTON
+   ========================================================= */
+
+.max-button {
+  display: block;
+
+  margin: -8px 0 18px auto;
+
+  padding: 5px 9px;
+
+  border: 0;
+  border-radius: 6px;
+
+  background:
+    rgba(217, 181, 109, 0.08);
+
+  color: var(--earo-gold-light);
+
+  font-size: 11px;
+  font-weight: 800;
+
+  cursor: pointer;
+
+  transition:
+    background var(--ease),
+    color var(--ease);
+}
+
+.max-button:hover {
+  background:
+    rgba(217, 181, 109, 0.15);
+
+  color: var(--earo-white);
+}
+
+
+/* =========================================================
+   MAIN ACTION BUTTON
+   ========================================================= */
+
+.vault-action-button {
+  width: 100%;
+  min-height: 54px;
+
+  margin-top: 5px;
+
+  border: 0;
+  border-radius: var(--radius-md);
+
+  background:
+    linear-gradient(
+      135deg,
+      var(--earo-gold-light),
+      var(--earo-gold)
+    );
+
+  color: #090a0c;
+
+  font-family: var(--font-body);
+  font-size: 14px;
+  font-weight: 800;
+
+  cursor: pointer;
+
+  box-shadow: var(--shadow-gold);
+
+  transition:
+    transform var(--ease),
+    box-shadow var(--ease),
+    background var(--ease),
+    opacity var(--ease);
+}
+
+.vault-action-button:hover:not(:disabled) {
+  transform: translateY(-1px);
+
+  background:
+    linear-gradient(
+      135deg,
+      #f5dda3,
+      var(--earo-gold-light)
+    );
+
+  box-shadow:
+    0 18px 45px
+    rgba(217, 181, 109, 0.22);
+}
+
+.vault-action-button:disabled {
+  cursor: not-allowed;
+  opacity: 0.45;
+  transform: none;
+}
+
+
+/* =========================================================
+   WALLET NOTICE
+   ========================================================= */
+
+.vault-notice {
+  margin: 18px 0 0;
+
+  text-align: center;
+
+  font-size: 13px;
+  line-height: 1.6;
+
+  color: var(--earo-text-muted);
+}
+
+
+/* =========================================================
+   INFORMATION SECTION
+   ========================================================= */
+
+.vault-info {
+  width: 100%;
+  margin-top: 25px;
+}
+
+.vault-info > h2 {
+  margin-bottom: 22px;
+
+  font-family: var(--font-display);
+  font-size: 25px;
+  font-weight: 700;
+  letter-spacing: -0.025em;
+
+  color: var(--earo-white);
+}
+
+
+/* =========================================================
+   INFORMATION GRID
+   ========================================================= */
+
+.vault-info-grid {
+  display: grid;
+
+  grid-template-columns:
+    repeat(3, minmax(0, 1fr));
+
+  gap: 18px;
+}
+
+.vault-info-grid > div {
+  position: relative;
+
+  min-height: 210px;
+
+  padding: 24px;
+
+  background:
+    rgba(255, 255, 255, 0.018);
+
+  border: 1px solid var(--earo-border);
+  border-radius: var(--radius-lg);
+
+  transition:
+    transform var(--ease),
+    border-color var(--ease),
+    background var(--ease);
+}
+
+.vault-info-grid > div:hover {
+  transform: translateY(-2px);
+
+  border-color: var(--earo-border-light);
+
+  background:
+    rgba(255, 255, 255, 0.025);
+}
+
+
+/* =========================================================
+   INFO NUMBER
+   ========================================================= */
+
+.vault-info-grid > div > span {
+  display: inline-flex;
+
+  align-items: center;
+  justify-content: center;
+
+  width: 36px;
+  height: 36px;
+
+  margin-bottom: 22px;
+
+  border: 1px solid
+    rgba(217, 181, 109, 0.22);
+
+  border-radius: 50%;
+
+  background:
+    rgba(217, 181, 109, 0.06);
+
+  color: var(--earo-gold-light);
+
+  font-size: 11px;
+  font-weight: 800;
+}
+
+
+/* =========================================================
+   INFO TITLE
+   ========================================================= */
+
+.vault-info-grid h3 {
+  margin: 0 0 10px;
+
+  font-family: var(--font-display);
+  font-size: 18px;
+  font-weight: 700;
+
+  color: var(--earo-white);
+}
+
+
+/* =========================================================
+   INFO TEXT
+   ========================================================= */
+
+.vault-info-grid p {
+  margin: 0;
+
+  font-size: 13px;
+  line-height: 1.7;
+
+  color: var(--earo-text-secondary);
+}
+
+
+/* =========================================================
+   RESPONSIVE — TABLET
+   ========================================================= */
+
+@media (max-width: 1000px) {
+
+  .vault-stats {
+    grid-template-columns:
+      repeat(2, minmax(0, 1fr));
+  }
+
+  .vault-info-grid {
+    grid-template-columns:
+      repeat(2, minmax(0, 1fr));
+  }
+
+}
+
+
+/* =========================================================
+   RESPONSIVE — MOBILE
+   ========================================================= */
+
+@media (max-width: 700px) {
+
+  .vault-page {
+    padding: 28px 16px 60px;
+  }
+
+  .vault-header {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .vault-header h1 {
+    font-size: 36px;
+  }
+
+  .vault-header p {
+    font-size: 14px;
+  }
+
+  .vault-wallet {
+    align-self: flex-start;
+  }
+
+  .vault-stats {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .vault-stat-card {
+    min-height: 125px;
+  }
+
+  .vault-card {
+    padding: 20px;
+    border-radius: var(--radius-lg);
+  }
+
+  .vault-card::before {
+    left: 20px;
+    right: 20px;
+  }
+
+  .vault-info-grid {
+    grid-template-columns: 1fr;
+  }
+
+}
+
+
+/* =========================================================
+   VERY SMALL SCREENS
+   ========================================================= */
+
+@media (max-width: 420px) {
+
+  .vault-page {
+    padding-left: 12px;
+    padding-right: 12px;
+  }
+
+  .vault-card {
+    padding: 16px;
+  }
+
+  .vault-stat-card {
+    padding: 18px;
+  }
+
+  .vault-info-grid > div {
+    padding: 20px;
+  }
+
+  .amount-input input {
+    font-size: 21px;
+  }
+
+}
+
+
+
+
+
+
+
+
+
+/* =========================================================
+   EAROVAULT — HISTORY PAGE
+   ========================================================= */
+
+.history-page {
+  width: 100%;
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: 42px 28px 80px;
+}
+
+
+/* =========================================================
+   HEADER
+   ========================================================= */
+
+.history-header {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 24px;
+  margin-bottom: 26px;
+}
+
+.history-header h1 {
+  margin: 0 0 8px;
+
+  font-family: var(--font-display);
+  font-size: clamp(34px, 4vw, 52px);
+  font-weight: 700;
+  line-height: 1.1;
+  letter-spacing: -0.04em;
+
+  color: var(--earo-white);
+}
+
+.history-header p {
+  margin: 0;
+
+  color: var(--earo-text-secondary);
+
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+
+/* =========================================================
+   REFRESH BUTTON
+   ========================================================= */
+
+.history-refresh {
+  min-height: 44px;
+  padding: 0 18px;
+
+  border: 1px solid var(--earo-border);
+  border-radius: var(--radius-md);
+
+  background: rgba(255, 255, 255, 0.025);
+
+  color: var(--earo-text);
+
+  font-family: var(--font-body);
+  font-size: 13px;
+  font-weight: 700;
+
+  cursor: pointer;
+
+  transition:
+    transform var(--ease),
+    border-color var(--ease),
+    background var(--ease),
+    color var(--ease),
+    box-shadow var(--ease);
+}
+
+.history-refresh:hover:not(:disabled) {
+  transform: translateY(-1px);
+
+  border-color: var(--earo-border-gold);
+
+  background: var(--earo-gold-transparent);
+
+  color: var(--earo-gold-light);
+
+  box-shadow: var(--shadow-gold);
+}
+
+.history-refresh:disabled {
+  cursor: not-allowed;
+  opacity: 0.5;
+}
+
+
+/* =========================================================
+   WALLET
+   ========================================================= */
+
+.history-wallet {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  width: 100%;
+
+  margin-bottom: 22px;
+  padding: 16px 20px;
+
+  background:
+    linear-gradient(
+      135deg,
+      rgba(255, 255, 255, 0.035),
+      rgba(255, 255, 255, 0.015)
+    );
+
+  border: 1px solid var(--earo-border);
+  border-radius: var(--radius-lg);
+}
+
+.history-wallet span {
+  color: var(--earo-text-secondary);
+
+  font-size: 13px;
+}
+
+.history-wallet strong {
+  color: var(--earo-gold-light);
+
+  font-family: var(--font-body);
+  font-size: 14px;
+  font-weight: 700;
+}
+
+
+/* =========================================================
+   FILTERS
+   ========================================================= */
+
+.history-filters {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+
+  margin-bottom: 24px;
+  padding: 5px;
+
+  width: fit-content;
+
+  background:
+    rgba(255, 255, 255, 0.025);
+
+  border: 1px solid var(--earo-border);
+  border-radius: var(--radius-md);
+}
+
+.history-filters button {
+  min-height: 38px;
+
+  padding: 0 17px;
+
+  border: 1px solid transparent;
+  border-radius: 7px;
+
+  background: transparent;
+
+  color: var(--earo-text-secondary);
+
+  font-family: var(--font-body);
+  font-size: 13px;
+  font-weight: 700;
+
+  cursor: pointer;
+
+  transition:
+    background var(--ease),
+    color var(--ease),
+    border-color var(--ease);
+}
+
+.history-filters button:hover {
+  color: var(--earo-white);
+}
+
+.history-filters button.active {
+  background:
+    linear-gradient(
+      135deg,
+      rgba(217, 181, 109, 0.18),
+      rgba(217, 181, 109, 0.07)
+    );
+
+  border-color:
+    rgba(217, 181, 109, 0.25);
+
+  color: var(--earo-gold-light);
+}
+
+
+/* =========================================================
+   ERROR
+   ========================================================= */
+
+.history-error {
+  margin-bottom: 22px;
+  padding: 15px 18px;
+
+  border: 1px solid rgba(255, 102, 125, 0.22);
+  border-radius: var(--radius-md);
+
+  background:
+    rgba(255, 102, 125, 0.07);
+
+  color: var(--earo-red);
+
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+
+/* =========================================================
+   LOADING
+   ========================================================= */
+
+.history-loading {
+  min-height: 300px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  gap: 16px;
+
+  color: var(--earo-text-secondary);
+}
+
+.history-spinner {
+  width: 34px;
+  height: 34px;
+
+  border: 3px solid var(--earo-border);
+
+  border-top-color:
+    var(--earo-gold);
+
+  border-radius: 50%;
+
+  animation:
+    history-spin 0.8s linear infinite;
+}
+
+@keyframes history-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.history-loading p {
+  margin: 0;
+
+  font-size: 14px;
+}
+
+
+/* =========================================================
+   HISTORY LIST
+   ========================================================= */
+
+.history-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+
+/* =========================================================
+   HISTORY CARD
+   ========================================================= */
+
+.history-card {
+  position: relative;
+
+  display: grid;
+
+  grid-template-columns:
+    48px
+    minmax(0, 1fr)
+    auto;
+
+  align-items: center;
+
+  gap: 18px;
+
+  padding: 20px;
+
+  background:
+    linear-gradient(
+      145deg,
+      rgba(255, 255, 255, 0.04),
+      rgba(255, 255, 255, 0.015)
+    );
+
+  border: 1px solid var(--earo-border);
+  border-radius: var(--radius-lg);
+
+  box-shadow: var(--shadow-sm);
+
+  transition:
+    transform var(--ease),
+    border-color var(--ease),
+    background var(--ease),
+    box-shadow var(--ease);
+}
+
+.history-card::before {
+  content: "";
+
+  position: absolute;
+
+  top: 0;
+  left: 22px;
+  right: 22px;
+
+  height: 1px;
+
+  background:
+    linear-gradient(
+      90deg,
+      transparent,
+      rgba(217, 181, 109, 0.28),
+      transparent
+    );
+}
+
+.history-card:hover {
+  transform: translateY(-2px);
+
+  border-color: var(--earo-border-light);
+
+  background:
+    linear-gradient(
+      145deg,
+      rgba(255, 255, 255, 0.055),
+      rgba(255, 255, 255, 0.02)
+    );
+
+  box-shadow: var(--shadow-md);
+}
+
+
+/* =========================================================
+   HISTORY ICON
+   ========================================================= */
+
+.history-icon {
+  width: 48px;
+  height: 48px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 14px;
+
+  font-size: 22px;
+  font-weight: 700;
+
+  flex-shrink: 0;
+}
+
+
+/* SWAP */
+
+.history-icon.swap {
+  background:
+    rgba(217, 181, 109, 0.09);
+
+  border:
+    1px solid rgba(217, 181, 109, 0.20);
+
+  color:
+    var(--earo-gold-light);
+}
+
+
+/* LIQUIDITY ADDED */
+
+.history-icon.added {
+  background:
+    rgba(54, 214, 160, 0.08);
+
+  border:
+    1px solid rgba(54, 214, 160, 0.18);
+
+  color:
+    var(--earo-green);
+}
+
+
+/* LIQUIDITY REMOVED */
+
+.history-icon.removed {
+  background:
+    rgba(255, 102, 125, 0.08);
+
+  border:
+    1px solid rgba(255, 102, 125, 0.18);
+
+  color:
+    var(--earo-red);
+}
+
+
+/* DEFAULT */
+
+.history-icon.default {
+  background:
+    rgba(255, 255, 255, 0.04);
+
+  border:
+    1px solid var(--earo-border);
+
+  color:
+    var(--earo-text-secondary);
+}
+
+
+/* =========================================================
+   HISTORY MAIN
+   ========================================================= */
+
+.history-main {
+  min-width: 0;
+}
+
+
+/* =========================================================
+   TITLE ROW
+   ========================================================= */
+
+.history-title-row {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+
+  margin-bottom: 5px;
+}
+
+.history-title-row h3 {
+  margin: 0;
+
+  color: var(--earo-white);
+
+  font-family: var(--font-display);
+  font-size: 16px;
+  font-weight: 700;
+  letter-spacing: -0.015em;
+}
+
+
+/* =========================================================
+   STATUS
+   ========================================================= */
+
+.history-status {
+  display: inline-flex;
+  align-items: center;
+
+  min-height: 22px;
+
+  padding: 0 8px;
+
+  border-radius: 999px;
+
+  background:
+    rgba(54, 214, 160, 0.08);
+
+  border:
+    1px solid rgba(54, 214, 160, 0.18);
+
+  color:
+    var(--earo-green);
+
+  font-size: 10px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+
+/* =========================================================
+   DESCRIPTION
+   ========================================================= */
+
+.history-description {
+  margin: 0 0 9px;
+
+  color: var(--earo-text-secondary);
+
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+
+/* =========================================================
+   AMOUNT
+   ========================================================= */
+
+.history-amount {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 9px;
+
+  margin-bottom: 8px;
+
+  color: var(--earo-white);
+
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.history-amount .arrow {
+  color: var(--earo-gold);
+  font-size: 16px;
+}
+
+
+/* =========================================================
+   DETAILS
+   ========================================================= */
+
+.history-details {
+  margin: 0 0 8px;
+
+  color: var(--earo-text-muted);
+
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+
+/* =========================================================
+   DATE
+   ========================================================= */
+
+.history-date {
+  color: var(--earo-text-muted);
+
+  font-size: 11px;
+}
+
+
+/* =========================================================
+   ACTION
+   ========================================================= */
+
+.history-action {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+}
+
+.history-action button {
+  min-height: 40px;
+
+  padding: 0 16px;
+
+  border: 1px solid var(--earo-border);
+  border-radius: var(--radius-md);
+
+  background:
+    rgba(255, 255, 255, 0.025);
+
+  color:
+    var(--earo-text-secondary);
+
+  font-family: var(--font-body);
+  font-size: 12px;
+  font-weight: 700;
+
+  cursor: pointer;
+
+  transition:
+    background var(--ease),
+    border-color var(--ease),
+    color var(--ease),
+    transform var(--ease);
+}
+
+.history-action button:hover:not(:disabled) {
+  transform: translateY(-1px);
+
+  border-color:
+    var(--earo-border-gold);
+
+  background:
+    var(--earo-gold-transparent);
+
+  color:
+    var(--earo-gold-light);
+}
+
+.history-action button:disabled {
+  cursor: not-allowed;
+  opacity: 0.35;
+}
+
+
+/* =========================================================
+   EMPTY STATE
+   ========================================================= */
+
+.history-empty {
+  min-height: 340px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  padding: 50px 24px;
+
+  text-align: center;
+
+  background:
+    linear-gradient(
+      145deg,
+      rgba(255, 255, 255, 0.035),
+      rgba(255, 255, 255, 0.012)
+    );
+
+  border: 1px solid var(--earo-border);
+  border-radius: var(--radius-xl);
+
+  box-shadow: var(--shadow-md);
+}
+
+.history-empty-icon {
+  width: 64px;
+  height: 64px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  margin-bottom: 20px;
+
+  border-radius: 18px;
+
+  background:
+    rgba(217, 181, 109, 0.07);
+
+  border:
+    1px solid rgba(217, 181, 109, 0.16);
+
+  color:
+    var(--earo-gold-light);
+
+  font-size: 27px;
+}
+
+.history-empty h2 {
+  margin: 0 0 8px;
+
+  color: var(--earo-white);
+
+  font-family: var(--font-display);
+  font-size: 22px;
+  font-weight: 700;
+}
+
+.history-empty p {
+  max-width: 440px;
+
+  margin: 0;
+
+  color: var(--earo-text-secondary);
+
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+
+/* =========================================================
+   WALLET NOT CONNECTED EMPTY STATE
+   ========================================================= */
+
+.history-page > .history-empty {
+  margin-top: 10px;
+}
+
+
+/* =========================================================
+   TABLET
+   ========================================================= */
+
+@media (max-width: 800px) {
+
+  .history-page {
+    padding: 34px 20px 60px;
+  }
+
+  .history-header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .history-refresh {
+    width: 100%;
+  }
+
+  .history-card {
+    grid-template-columns:
+      44px
+      minmax(0, 1fr);
+
+    gap: 15px;
+  }
+
+  .history-icon {
+    width: 44px;
+    height: 44px;
+  }
+
+  .history-action {
+    grid-column: 2;
+    justify-content: flex-start;
+
+    margin-top: 4px;
+  }
+
+  .history-action button {
+    width: 100%;
+  }
+
+}
+
+
+/* =========================================================
+   MOBILE
+   ========================================================= */
+
+@media (max-width: 600px) {
+
+  .history-page {
+    padding: 28px 16px 55px;
+  }
+
+  .history-header h1 {
+    font-size: 34px;
+  }
+
+  .history-header p {
+    font-size: 14px;
+  }
+
+  .history-wallet {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 6px;
+  }
+
+  .history-filters {
+    width: 100%;
+  }
+
+  .history-filters button {
+    flex: 1;
+    padding: 0 10px;
+  }
+
+  .history-card {
+    padding: 17px;
+    border-radius: var(--radius-lg);
+  }
+
+  .history-card::before {
+    left: 17px;
+    right: 17px;
+  }
+
+  .history-title-row h3 {
+    font-size: 15px;
+  }
+
+  .history-description {
+    font-size: 12px;
+  }
+
+  .history-amount {
+    font-size: 13px;
+  }
+
+  .history-empty {
+    min-height: 300px;
+    padding: 40px 18px;
+  }
+
+}
+
+
+/* =========================================================
+   VERY SMALL SCREENS
+   ========================================================= */
+
+@media (max-width: 420px) {
+
+  .history-page {
+    padding-left: 12px;
+    padding-right: 12px;
+  }
+
+  .history-header h1 {
+    font-size: 30px;
+  }
+
+  .history-filters {
+    gap: 4px;
+  }
+
+  .history-filters button {
+    min-height: 36px;
+    font-size: 12px;
+  }
+
+  .history-card {
+    grid-template-columns: 40px minmax(0, 1fr);
+    gap: 12px;
+  }
+
+  .history-icon {
+    width: 40px;
+    height: 40px;
+    border-radius: 12px;
+    font-size: 18px;
+  }
+
+  .history-action {
+    grid-column: 1 / -1;
+  }
+
+}

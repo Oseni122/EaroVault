@@ -1,0 +1,1285 @@
+/* =========================================================
+   EAROVAULT
+   GLOBAL DESIGN SYSTEM
+   index.css
+
+   GLOBAL ONLY:
+   - Fonts
+   - Colors
+   - Typography
+   - Reset
+   - Body
+   - Buttons
+   - Inputs
+   - Global utilities
+   - Responsive foundation
+   ========================================================= */
+
+
+/* =========================================================
+   FONT IMPORTS
+   ========================================================= */
+
+@import url(
+  'https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&family=DM+Mono:wght@400;500&display=swap'
+);
+
+
+/* =========================================================
+   ROOT VARIABLES
+   ========================================================= */
+
+:root {
+
+  /* =======================================================
+     BRAND
+     ======================================================= */
+
+  --earo-gold: #d9b56d;
+  --earo-gold-light: #f1d99b;
+  --earo-gold-dark: #9f7b3c;
+
+  --earo-gold-transparent:
+    rgba(217, 181, 109, 0.12);
+
+  --earo-gold-glow:
+    rgba(217, 181, 109, 0.18);
+
+
+  /* =======================================================
+     BACKGROUNDS
+     ======================================================= */
+
+  --earo-black: #050607;
+
+  --earo-bg: #07090b;
+
+  --earo-bg-2: #0a0d10;
+
+  --earo-bg-3: #0d1115;
+
+
+  /* =======================================================
+     SURFACES
+     ======================================================= */
+
+  --earo-surface: #101419;
+
+  --earo-surface-2: #13181e;
+
+  --earo-surface-3: #171d24;
+
+  --earo-surface-glass:
+    rgba(255, 255, 255, 0.035);
+
+
+  /* =======================================================
+     BORDERS
+     ======================================================= */
+
+  --earo-border:
+    rgba(255, 255, 255, 0.075);
+
+  --earo-border-light:
+    rgba(255, 255, 255, 0.12);
+
+  --earo-border-gold:
+    rgba(217, 181, 109, 0.32);
+
+
+  /* =======================================================
+     TEXT
+     ======================================================= */
+
+  --earo-white: #ffffff;
+
+  --earo-text: #f4f3ef;
+
+  --earo-text-secondary: #b8bcc2;
+
+  --earo-text-muted: #777e87;
+
+  --earo-text-faint: #50565e;
+
+
+  /* =======================================================
+     STATUS COLORS
+     ======================================================= */
+
+  --earo-green: #36d6a0;
+
+  --earo-green-bg:
+    rgba(54, 214, 160, 0.09);
+
+  --earo-red: #ff667d;
+
+  --earo-red-bg:
+    rgba(255, 102, 125, 0.09);
+
+  --earo-orange: #f4ad62;
+
+  --earo-orange-bg:
+    rgba(244, 173, 98, 0.09);
+
+  --earo-blue: #6e9fff;
+
+  --earo-blue-bg:
+    rgba(110, 159, 255, 0.09);
+
+
+  /* =======================================================
+     TYPOGRAPHY
+     ======================================================= */
+
+  --font-display:
+    "Manrope",
+    sans-serif;
+
+  --font-body:
+    "Inter",
+    sans-serif;
+
+  --font-mono:
+    "DM Mono",
+    monospace;
+
+
+  /* =======================================================
+     FONT SIZES
+     ======================================================= */
+
+  --text-xs: 11px;
+
+  --text-sm: 13px;
+
+  --text-base: 15px;
+
+  --text-md: 16px;
+
+  --text-lg: 18px;
+
+  --text-xl: 21px;
+
+  --text-2xl: 26px;
+
+  --text-3xl: 32px;
+
+  --text-4xl: 40px;
+
+  --text-5xl: 52px;
+
+
+  /* =======================================================
+     RADIUS
+     ======================================================= */
+
+  --radius-xs: 6px;
+
+  --radius-sm: 9px;
+
+  --radius-md: 13px;
+
+  --radius-lg: 18px;
+
+  --radius-xl: 24px;
+
+  --radius-2xl: 30px;
+
+  --radius-pill: 999px;
+
+
+  /* =======================================================
+     SHADOWS
+     ======================================================= */
+
+  --shadow-sm:
+    0 5px 20px rgba(0, 0, 0, 0.20);
+
+  --shadow-md:
+    0 15px 40px rgba(0, 0, 0, 0.30);
+
+  --shadow-lg:
+    0 25px 80px rgba(0, 0, 0, 0.40);
+
+  --shadow-gold:
+    0 15px 45px rgba(217, 181, 109, 0.12);
+
+
+  /* =======================================================
+     TRANSITIONS
+     ======================================================= */
+
+  --ease:
+    180ms cubic-bezier(.4, 0, .2, 1);
+
+  --ease-slow:
+    300ms cubic-bezier(.4, 0, .2, 1);
+
+
+  /* =======================================================
+     LAYOUT
+     ======================================================= */
+
+  --page-width: 1240px;
+
+  --page-padding: 28px;
+
+}
+
+
+/* =========================================================
+   GLOBAL RESET
+   ========================================================= */
+
+*,
+*::before,
+*::after {
+
+  box-sizing: border-box;
+
+  margin: 0;
+
+  padding: 0;
+
+}
+
+
+/* =========================================================
+   HTML
+   ========================================================= */
+
+html {
+
+  width: 100%;
+
+  min-height: 100%;
+
+  background:
+    var(--earo-bg);
+
+  color-scheme: dark;
+
+  scroll-behavior: smooth;
+
+}
+
+
+/* =========================================================
+   BODY
+   ========================================================= */
+
+body {
+
+  width: 100%;
+
+  min-width: 320px;
+
+  min-height: 100vh;
+
+  background:
+
+    radial-gradient(
+      circle at 50% -15%,
+      rgba(217, 181, 109, 0.07),
+      transparent 32%
+    ),
+
+    radial-gradient(
+      circle at 100% 40%,
+      rgba(217, 181, 109, 0.025),
+      transparent 28%
+    ),
+
+    var(--earo-bg);
+
+  color:
+    var(--earo-text);
+
+  font-family:
+    var(--font-body);
+
+  font-size:
+    var(--text-base);
+
+  font-weight:
+    400;
+
+  line-height:
+    1.6;
+
+  -webkit-font-smoothing:
+    antialiased;
+
+  -moz-osx-font-smoothing:
+    grayscale;
+
+  overflow-x:
+    hidden;
+
+}
+
+
+/* =========================================================
+   ROOT
+   ========================================================= */
+
+#root {
+
+  width: 100%;
+
+  min-height: 100vh;
+
+}
+
+
+/* =========================================================
+   HEADINGS
+   ========================================================= */
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+
+  margin: 0;
+
+  color:
+    var(--earo-white);
+
+  font-family:
+    var(--font-display);
+
+  font-weight:
+    700;
+
+  letter-spacing:
+    -0.035em;
+
+  line-height:
+    1.15;
+
+}
+
+
+/* =========================================================
+   HEADING SIZES
+
+   Larger than the previous version so the DApp
+   doesn't look tiny.
+   ========================================================= */
+
+h1 {
+
+  font-size:
+    clamp(34px, 4vw, 52px);
+
+}
+
+
+h2 {
+
+  font-size:
+    clamp(28px, 3vw, 40px);
+
+}
+
+
+h3 {
+
+  font-size:
+    22px;
+
+}
+
+
+h4 {
+
+  font-size:
+    18px;
+
+}
+
+
+h5 {
+
+  font-size:
+    16px;
+
+}
+
+
+h6 {
+
+  font-size:
+    15px;
+
+}
+
+
+/* =========================================================
+   PARAGRAPHS
+   ========================================================= */
+
+p {
+
+  margin: 0;
+
+  color:
+    var(--earo-text-secondary);
+
+  font-size:
+    var(--text-base);
+
+}
+
+
+/* =========================================================
+   SMALL TEXT
+   ========================================================= */
+
+small {
+
+  font-size:
+    var(--text-sm);
+
+  color:
+    var(--earo-text-muted);
+
+}
+
+
+/* =========================================================
+   STRONG
+   ========================================================= */
+
+strong {
+
+  font-weight:
+    700;
+
+}
+
+
+/* =========================================================
+   LINKS
+   ========================================================= */
+
+a {
+
+  color:
+    inherit;
+
+  text-decoration:
+    none;
+
+  transition:
+
+    color var(--ease),
+
+    opacity var(--ease);
+
+}
+
+
+a:hover {
+
+  color:
+    var(--earo-gold-light);
+
+}
+
+
+/* =========================================================
+   BUTTONS
+   ========================================================= */
+
+button {
+
+  border:
+    0;
+
+  outline:
+    0;
+
+  margin:
+    0;
+
+  font-family:
+    var(--font-body);
+
+  font-size:
+    var(--text-sm);
+
+  font-weight:
+    600;
+
+  cursor:
+    pointer;
+
+  transition:
+
+    transform var(--ease),
+
+    background var(--ease),
+
+    border-color var(--ease),
+
+    color var(--ease),
+
+    box-shadow var(--ease),
+
+    opacity var(--ease);
+
+}
+
+
+button:disabled {
+
+  cursor:
+    not-allowed;
+
+  opacity:
+    0.55;
+
+}
+
+
+/* =========================================================
+   INPUTS
+   ========================================================= */
+
+input,
+textarea,
+select {
+
+  margin:
+    0;
+
+  font-family:
+    var(--font-body);
+
+  font-size:
+    var(--text-base);
+
+  color:
+    var(--earo-text);
+
+}
+
+
+input::placeholder,
+textarea::placeholder {
+
+  color:
+    var(--earo-text-faint);
+
+}
+
+
+input:focus,
+textarea:focus,
+select:focus {
+
+  outline:
+    none;
+
+}
+
+
+/* =========================================================
+   NUMBER INPUT
+   ========================================================= */
+
+input[type="number"] {
+
+  appearance:
+    textfield;
+
+}
+
+
+input[type="number"]::-webkit-inner-spin-button,
+input[type="number"]::-webkit-outer-spin-button {
+
+  appearance:
+    none;
+
+  margin:
+    0;
+
+}
+
+
+/* =========================================================
+   IMAGES
+   ========================================================= */
+
+img {
+
+  display:
+    block;
+
+  max-width:
+    100%;
+
+}
+
+
+/* =========================================================
+   SELECTION
+   ========================================================= */
+
+::selection {
+
+  background:
+    rgba(217, 181, 109, 0.25);
+
+  color:
+    #ffffff;
+
+}
+
+
+/* =========================================================
+   SCROLLBAR
+   ========================================================= */
+
+::-webkit-scrollbar {
+
+  width:
+    7px;
+
+  height:
+    7px;
+
+}
+
+
+::-webkit-scrollbar-track {
+
+  background:
+    var(--earo-bg);
+
+}
+
+
+::-webkit-scrollbar-thumb {
+
+  background:
+    #252b31;
+
+  border-radius:
+    var(--radius-pill);
+
+}
+
+
+::-webkit-scrollbar-thumb:hover {
+
+  background:
+    #353c44;
+
+}
+
+
+/* =========================================================
+   GLOBAL MONOSPACE
+   ========================================================= */
+
+.earo-mono {
+
+  font-family:
+    var(--font-mono);
+
+  letter-spacing:
+    -0.02em;
+
+}
+
+
+/* =========================================================
+   GOLD TEXT
+   ========================================================= */
+
+.earo-gold {
+
+  color:
+    var(--earo-gold);
+
+}
+
+
+/* =========================================================
+   GREEN TEXT
+   ========================================================= */
+
+.earo-green {
+
+  color:
+    var(--earo-green);
+
+}
+
+
+/* =========================================================
+   MUTED TEXT
+   ========================================================= */
+
+.earo-muted {
+
+  color:
+    var(--earo-text-muted);
+
+}
+
+
+/* =========================================================
+   STATUS DOT
+   ========================================================= */
+
+.earo-status-dot {
+
+  display:
+    inline-block;
+
+  width:
+    8px;
+
+  height:
+    8px;
+
+  flex-shrink:
+    0;
+
+  border-radius:
+    50%;
+
+  background:
+    var(--earo-green);
+
+  box-shadow:
+
+    0 0 0 3px
+    rgba(54, 214, 160, 0.08),
+
+    0 0 12px
+    rgba(54, 214, 160, 0.35);
+
+}
+
+
+/* =========================================================
+   GLOBAL GLASS
+   ========================================================= */
+
+.earo-glass {
+
+  background:
+    rgba(255, 255, 255, 0.025);
+
+  border:
+    1px solid var(--earo-border);
+
+  backdrop-filter:
+    blur(20px);
+
+  -webkit-backdrop-filter:
+    blur(20px);
+
+}
+
+
+/* =========================================================
+   GLOBAL CARD
+   ========================================================= */
+
+.earo-card {
+
+  background:
+
+    linear-gradient(
+      145deg,
+      rgba(255, 255, 255, 0.035),
+      rgba(255, 255, 255, 0.012)
+    );
+
+  border:
+    1px solid var(--earo-border);
+
+  border-radius:
+    var(--radius-xl);
+
+  box-shadow:
+    var(--shadow-sm);
+
+  transition:
+
+    border-color var(--ease),
+
+    transform var(--ease),
+
+    box-shadow var(--ease);
+
+}
+
+
+.earo-card:hover {
+
+  border-color:
+    var(--earo-border-light);
+
+}
+
+
+/* =========================================================
+   PRIMARY BUTTON
+   ========================================================= */
+
+.earo-primary-btn {
+
+  min-height:
+    48px;
+
+  padding:
+    0 22px;
+
+  border-radius:
+    var(--radius-md);
+
+  background:
+
+    linear-gradient(
+      135deg,
+      var(--earo-gold-light),
+      var(--earo-gold)
+    );
+
+  color:
+    #090a0c;
+
+  font-size:
+    14px;
+
+  font-weight:
+    700;
+
+  box-shadow:
+    var(--shadow-gold);
+
+}
+
+
+.earo-primary-btn:hover:not(:disabled) {
+
+  transform:
+    translateY(-1px);
+
+  box-shadow:
+
+    0 18px 45px
+    rgba(217, 181, 109, 0.20);
+
+}
+
+
+/* =========================================================
+   SECONDARY BUTTON
+   ========================================================= */
+
+.earo-secondary-btn {
+
+  min-height:
+    48px;
+
+  padding:
+    0 22px;
+
+  border:
+    1px solid var(--earo-border);
+
+  border-radius:
+    var(--radius-md);
+
+  background:
+    rgba(255, 255, 255, 0.025);
+
+  color:
+    var(--earo-text);
+
+  font-size:
+    14px;
+
+  font-weight:
+    600;
+
+}
+
+
+.earo-secondary-btn:hover:not(:disabled) {
+
+  border-color:
+    var(--earo-border-gold);
+
+  background:
+    var(--earo-gold-transparent);
+
+  color:
+    var(--earo-gold-light);
+
+}
+
+
+/* =========================================================
+   GLOBAL LABEL
+   ========================================================= */
+
+.earo-label {
+
+  display:
+    block;
+
+  margin-bottom:
+    8px;
+
+  color:
+    var(--earo-text-muted);
+
+  font-size:
+    var(--text-sm);
+
+  font-weight:
+    600;
+
+  letter-spacing:
+    0.04em;
+
+}
+
+
+/* =========================================================
+   GLOBAL EYEBROW
+   ========================================================= */
+
+.earo-eyebrow {
+
+  display:
+    inline-flex;
+
+  align-items:
+    center;
+
+  gap:
+    8px;
+
+  color:
+    var(--earo-gold);
+
+  font-family:
+    var(--font-mono);
+
+  font-size:
+    var(--text-xs);
+
+  font-weight:
+    500;
+
+  letter-spacing:
+    0.14em;
+
+  text-transform:
+    uppercase;
+
+}
+
+
+/* =========================================================
+   GLOBAL DIVIDER
+   ========================================================= */
+
+.earo-divider {
+
+  width:
+    100%;
+
+  height:
+    1px;
+
+  background:
+    var(--earo-border);
+
+}
+
+
+/* =========================================================
+   GLOBAL APP FOUNDATION
+   ========================================================= */
+
+.ev-app {
+
+  width:
+    100%;
+
+  min-height:
+    100vh;
+
+  margin:
+    0;
+
+  padding:
+    0;
+
+}
+
+
+/* =========================================================
+   GLOBAL PAGE WIDTH
+
+   IMPORTANT:
+   This prevents content from sticking to the
+   browser's right edge.
+   ========================================================= */
+
+.ev-container {
+
+  width:
+    calc(100% - (var(--page-padding) * 2));
+
+  max-width:
+    var(--page-width);
+
+  margin:
+    0 auto;
+
+}
+
+
+/* =========================================================
+   PAGE CONTENT
+   ========================================================= */
+
+.ev-page-content {
+
+  width:
+    100%;
+
+  max-width:
+    var(--page-width);
+
+  margin:
+    0 auto;
+
+  padding:
+    0 var(--page-padding);
+
+}
+
+
+/* =========================================================
+   FINANCIAL NUMBERS
+   ========================================================= */
+
+.ev-number,
+.ev-balance,
+.ev-amount,
+.ev-price,
+.ev-portfolio-value {
+
+  font-family:
+    var(--font-display);
+
+  font-variant-numeric:
+    tabular-nums;
+
+  letter-spacing:
+    -0.025em;
+
+}
+
+
+/* =========================================================
+   PREVENT HORIZONTAL OVERFLOW
+   ========================================================= */
+
+.ev-app,
+.ev-app * {
+
+  min-width:
+    0;
+
+}
+
+
+/* =========================================================
+   MOBILE
+   ========================================================= */
+
+@media (max-width: 900px) {
+
+  :root {
+
+    --page-padding:
+      20px;
+
+  }
+
+
+  body {
+
+    font-size:
+      15px;
+
+  }
+
+
+  h1 {
+
+    font-size:
+      34px;
+
+  }
+
+
+  h2 {
+
+    font-size:
+      28px;
+
+  }
+
+
+  h3 {
+
+    font-size:
+      20px;
+
+  }
+
+}
+
+
+/* =========================================================
+   SMALL MOBILE
+   ========================================================= */
+
+@media (max-width: 600px) {
+
+  :root {
+
+    --page-padding:
+      16px;
+
+  }
+
+
+  body {
+
+    font-size:
+      14px;
+
+  }
+
+
+  h1 {
+
+    font-size:
+      30px;
+
+  }
+
+
+  h2 {
+
+    font-size:
+      25px;
+
+  }
+
+
+  h3 {
+
+    font-size:
+      19px;
+
+  }
+
+
+  p {
+
+    font-size:
+      14px;
+
+  }
+
+
+  .ev-container {
+
+    width:
+      calc(100% - 32px);
+
+  }
+
+}
+
+
+/* =========================================================
+   VERY SMALL MOBILE
+   ========================================================= */
+
+@media (max-width: 400px) {
+
+  :root {
+
+    --page-padding:
+      12px;
+
+  }
+
+
+  h1 {
+
+    font-size:
+      28px;
+
+  }
+
+
+  h2 {
+
+    font-size:
+      23px;
+
+  }
+
+
+  .ev-container {
+
+    width:
+      calc(100% - 24px);
+
+  }
+
+}
+
+
+/* =========================================================
+   REDUCED MOTION
+   ========================================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+  * {
+
+    scroll-behavior:
+      auto !important;
+
+    transition:
+      none !important;
+
+    animation:
+      none !important;
+
+  }
+
+}
